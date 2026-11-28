@@ -37,20 +37,28 @@
   });
 
   var css = [
-    /* Everywhere: no way into Explore. */
-    'a[href="/explore/"], a[href^="/explore/tags/"] { display: none !important; }',
+    /* Everywhere: no way into Explore (grids, hashtags, suggested people). Search stays. */
+    'a[href^="/explore/"]:not([href^="/explore/search"]) { display: none !important; }',
 
     /* Home: keep the stories tray (not an <article>), hide every post and suggestion. */
     'html[data-unscroll-page="home"] article { display: none !important; }',
+    /* With the posts hidden, the "loading more" spinner would spin forever. */
+    'html[data-unscroll-page="home"] main [data-visualcompletion="loading-state"] { display: none !important; }',
     'html[data-unscroll-page="home"] main:has(article)::after {',
     '  content: "Feed hidden \\2014  tap a story above, or use Search and Messages below.";',
     '  display: block; padding: 48px 24px; text-align: center;',
     '  color: #8e8e8e; font: 15px/1.4 -apple-system, Roboto, sans-serif;',
     '}',
 
-    /* Search: keep the box and results list, hide the suggested-posts grid. */
-    'html[data-unscroll-page="search"] main a[href^="/p/"],',
-    'html[data-unscroll-page="search"] main a[href^="/reel/"] { display: none !important; }',
+    /* Search: keep the box and the accounts list, hide post grids (a keyword search is one
+       endless grid). Posts link as /p/ID or /name/p/ID, reels as /reel/ID or /name/reel/ID. */
+    'html[data-unscroll-page="search"] main a[href*="/p/"],',
+    'html[data-unscroll-page="search"] main a[href*="/reel/"] { display: none !important; }',
+    'html[data-unscroll-page="search"] main:has(a[href*="/p/"])::before {',
+    '  content: "Post grids are hidden. Search for an account by name instead.";',
+    '  display: block; padding: 40px 24px; text-align: center;',
+    '  color: #8e8e8e; font: 15px/1.4 -apple-system, Roboto, sans-serif;',
+    '}',
 
     /* A post or reel opened from a chat pops up in a box whose bottom half (likes,
        comments) is wider than the video, so on a phone its right side is cut off.
@@ -63,8 +71,11 @@
   ];
   /* Reels links stay hidden unless Reels are unlocked. */
   if (REELS !== 'FULL') css.unshift('a[href="/reels/"], a[href^="/reels/"] { display: none !important; }');
-  /* A profile's Reels tab (/name/reels/) only leads to "blocked" while Reels are off. */
-  if (REELS === 'OFF') css.unshift('a[href$="/reels/"] { display: none !important; }');
+  /* While Reels are off, a profile's Reels tab and its reel tiles only lead to "blocked":
+     hide the tab, and dim the tiles (hiding them would leave holes in the grid). */
+  if (REELS === 'OFF') css.unshift(
+    'a[href$="/reels/"] { display: none !important; }',
+    'a[href*="/reel/"] { opacity: .15 !important; pointer-events: none !important; }');
   var CSS = css.join('\n');
 
   /* Home: a quote where the feed used to be, a new one each time you come back. */
@@ -146,6 +157,14 @@
     }
     return null;
   }
+  /* Is this video in a reel list (the snapping, scrolling viewer a chat opens)? */
+  function inReelList(v) {
+    for (var n = v.parentElement; n && n !== document.body; n = n.parentElement) {
+      var cs = getComputedStyle(n);
+      if (cs.scrollSnapType && cs.scrollSnapType !== 'none' && n.scrollHeight > n.clientHeight * 1.5) return true;
+    }
+    return false;
+  }
   function srcOf(v) { return v.currentSrc || v.src || v.poster || ''; }
   /* A reel-shaped video: portrait 3:2 or taller (not a 4:5 post video) and reasonably big. */
   function isReel(v) {
@@ -166,7 +185,7 @@
     var vids = document.getElementsByTagName('video');
     for (var i = 0; i < vids.length; i++) { try { vids[i].muted = true; vids[i].pause(); } catch (e) {} }
   }
-  function block() {
+  function block(title, text) {
     if (blocked || REELS === 'FULL') return;
     blocked = true;
     pauseAll();
@@ -181,11 +200,14 @@
     ].join(';'));
     el.innerHTML =
       '<div style="font-size:56px;line-height:1">✋</div>' +
-      '<div style="font-size:24px;font-weight:700;margin:16px 0 8px">No scrolling</div>' +
-      '<div style="color:#a8a8b0;max-width:320px">You watched the reel you were sent. Swiping on to more reels is blocked.</div>' +
+      '<div id="unscroll-stop-t" style="font-size:24px;font-weight:700;margin:16px 0 8px"></div>' +
+      '<div id="unscroll-stop-m" style="color:#a8a8b0;max-width:320px"></div>' +
       '<div id="unscroll-stop-q" style="font:italic 16px/1.5 Georgia,serif;color:#8e8e96;max-width:320px;margin-top:28px;white-space:pre-line"></div>' +
       '<button id="unscroll-stop-btn" style="margin-top:36px;padding:14px 28px;border:0;border-radius:12px;' +
       'background:#ff8a65;color:#0b0b0f;font:600 16px -apple-system,Roboto,sans-serif">Back to Messages</button>';
+    el.querySelector('#unscroll-stop-t').textContent = title || 'No scrolling';
+    el.querySelector('#unscroll-stop-m').textContent = text ||
+      'You watched the reel you were sent. Swiping on to more reels is blocked.';
     if (q) el.querySelector('#unscroll-stop-q').textContent = q.by ? '“' + q.text + '”\n— ' + q.by : q.text;
     ['touchstart', 'touchmove', 'wheel', 'pointerdown', 'pointermove', 'click'].forEach(function (t) {
       el.addEventListener(t, function (e) {
@@ -301,6 +323,21 @@
     window.addEventListener('scroll', checkReelMoved, true);
   }
 
+  /*
+   * Instagram's "Use the app" bar sits fixed above its bottom nav and covers the like and
+   * comment buttons of a post. Its wording follows the account language.
+   */
+  var APP_BANNER = /^(use the app|app gebruiken|uygulamay\u0131 kullan|open (the )?app|uygulamada a\u00e7)$/i;
+  function hideAppBanner() {
+    var btns = document.querySelectorAll('button, a[role="button"], div[role="button"]');
+    for (var i = 0; i < btns.length; i++) {
+      if (!APP_BANNER.test((btns[i].textContent || '').trim())) continue;
+      for (var n = btns[i]; n && n !== document.body; n = n.parentElement) {
+        if (getComputedStyle(n).position === 'fixed') { n.style.setProperty('display', 'none', 'important'); break; }
+      }
+    }
+  }
+
   function ensureStyle() {
     if (document.getElementById('unscroll-css')) return;
     var parent = document.head || document.documentElement;
@@ -322,9 +359,15 @@
       lastPath = path;
     }
     unblockIfLeft();
+    if (!blocked && REELS === 'OFF') {
+      /* Reels are blocked: a chat's reel viewer (it keeps the chat's address) stops at once. */
+      var rv = viewerVideo();
+      if (rv && inReelList(rv)) block('Reels are blocked', 'Reels sent to you are blocked too. To watch them, set \u22EF \u2192 Reels setting \u2192 Only reels sent to me.');
+    }
     if (blocked) pauseAll(); // nothing plays behind the screen
     else checkReelMoved();
     fixCroppedReel();
+    hideAppBanner();
     if (root.getAttribute('data-unscroll-page') !== p) {
       root.setAttribute('data-unscroll-page', p);
       if (p === 'home') showQuote();
