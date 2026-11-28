@@ -1,5 +1,5 @@
 {
-  "configVersion": 8,
+  "configVersion": 9,
   "script": "unscroll.js",
   "reelsUnlockMinutes": 10,
   "reelsUnlockDelaySeconds": 10,
@@ -142,6 +142,3938 @@
     },
     {
       "text": "Birine yaz, sonra çık. İşin bitti.",
+      "by": ""
+    },
+    {
+      "text": "Erken kalkan yol alır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Kervan yolda düzülür.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Ağaç yaşken eğilir.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Demir tavında dövülür.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Geç olsun da güç olmasın.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Zararın neresinden dönülse kârdır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Bin bilsen de bir bilene danış.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Gün doğmadan neler doğar.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Sakla samanı, gelir zamanı.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Sabrın sonu selamettir.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Sabreden derviş muradına ermiş.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Ağır ol ki molla desinler.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Acele işe şeytan karışır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Acele ile giden ecele gider.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Bir elin nesi var, iki elin sesi var.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Birlikten kuvvet doğar.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Bir çiçekle yaz olmaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Her işte bir hayır vardır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Emek olmadan yemek olmaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Ne ekersen onu biçersin.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Bal tutan parmağını yalar.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Gülü seven dikenine katlanır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Taşıma su ile değirmen dönmez.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Tatlı dil yılanı deliğinden çıkarır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Aç gözünü, açarlar gözünü.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Dil kılıçtan keskindir.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Kılıç yarası geçer, dil yarası geçmez.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Bin düşün, bir söyle.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Çok laf yalansız, çok mal haramsız olmaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Ayağını yorganına göre uzat.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Azıcık aşım, kaygısız başım.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Kanaat tükenmez bir hazinedir.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Aza kanaat etmeyen çoğu hiç bulamaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Her şeyin fazlası zarardır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Ağır kazan geç kaynar.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Sabır ile koruk helva olur, dut yaprağı atlas olur.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Bilmemek ayıp değil, öğrenmemek ayıptır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Akıl akıldan üstündür.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Bir musibet bin nasihatten yeğdir.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Düşmez kalkmaz bir Allah.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Gözden ırak olan gönülden de ırak olur.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Dost kara günde belli olur.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Dost acı söyler.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Eski dost düşman olmaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Bin dost az, bir düşman çok.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Bir fincan kahvenin kırk yıl hatırı vardır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Ev alma, komşu al.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Komşu komşunun külüne muhtaçtır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Üzüm üzüme baka baka kararır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Akıl yaşta değil, baştadır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Ak akçe kara gün içindir.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Her şeyin başı sağlık.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Hastalık atla gelir, karınca ile gider.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Gönül ne kahve ister ne kahvehane; gönül sohbet ister, kahve bahane.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Bin ölç, bir biç.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Ağustosta beli yanmayanın zemheride kazanı kaynamaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Yazın gölge hoş, kışın çuval boş.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Yazın başı pişen kışın aşı pişer.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Rüzgâr eken fırtına biçer.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Tembele iş buyur, sana akıl öğretsin.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Kendi düşen ağlamaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Her koyun kendi bacağından asılır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Bugünün tavuğu yarının kazından iyidir.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Çıkmadık candan umut kesilmez.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Damlayan su taşı deler.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Dağ dağa kavuşmaz, insan insana kavuşur.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Dağ ne kadar yüksek olsa, yol onun üstünden geçer.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "İyilik yap denize at, balık bilmezse Halik bilir.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Söz var iş bitirir, söz var baş yitirir.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Lafla peynir gemisi yürümez.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Kolay gelen kolay gider.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Dereyi görmeden paçaları sıvama.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Kaz gelecek yerden tavuk esirgenmez.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Keskin sirke küpüne zarar.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Öfkeyle kalkan zararla oturur.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Atı alan Üsküdar'ı geçti.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Son pişmanlık fayda vermez.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Vakitsiz öten horozun başını keserler.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Ağaca çıkan keçinin dala bakan oğlağı olur.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "İki karpuz bir koltuğa sığmaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Yolcu yolunda gerek.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Zahmetsiz rahmet olmaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "İşten artmaz, dişten artar.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "İnsanoğlunun gözünü bir avuç toprak doyurur.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Dünya malı dünyada kalır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Dünya bir pencere, gelen baktı geçti.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Gün ola, harman ola.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Harekette bereket vardır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Bülbülü altın kafese koymuşlar, \"Ah vatanım!\" demiş.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Su akarken testiyi doldurmalı.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Su akar, yatağını bulur.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Akarsu pislik tutmaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Kul hatasız olmaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Gönülden gönüle yol vardır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Ağacı kurt, insanı dert yer.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Her yiğidin bir yoğurt yiyişi vardır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Ne doğrarsan aşına, o çıkar kaşığına.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Yüz yüzden utanır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Can çıkmayınca huy çıkmaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Huylu huyundan vazgeçmez.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Alışmış kudurmuştan beterdir.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Kırk yıllık Kâni olur mu Yani?",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Büyük lokma ye, büyük söz söyleme.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Az tamah çok ziyan getirir.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "İnsan yedisinde ne ise yetmişinde de odur.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Danışan dağı aşmış, danışmayan düz yolda şaşmış.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Aklın yolu birdir.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Komşunun tavuğu komşuya kaz görünür.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Elin ağzı torba değil ki büzesin.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Bağ dua değil, çapa ister.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Hazıra dağ dayanmaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Ateşle barut bir arada durmaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Boş gezenin boş kalfası.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Boş çuval ayakta durmaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Gezen kurt aç kalmaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Ağzından çıkanı kulağın işitsin.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Boş başak dik durur.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Dost başa, düşman ayağa bakar.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Önce yoldaş, sonra yol.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Güneş girmeyen eve doktor girer.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Çivi çiviyi söker.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Yuvarlanan taş yosun tutmaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Sel gider, kum kalır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Taş yerinde ağırdır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Çok bilen çok yanılır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Çok yaşayan bilmez, çok gezen bilir.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Zaman sana uymazsa sen zamana uy.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Geçmişe mazi, yenmişe kuzu derler.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Ava giden avlanır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Ne verirsen elinle, o gider seninle.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Yiğit düştüğü yerden kalkar.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Sora sora Bağdat bulunur.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Söz uçar, yazı kalır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Dikensiz gül olmaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Dili tatlı olanın dostu çok olur.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "İt ürür, kervan yürür.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Bakmakla usta olunmaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Bakmakla öğrenilseydi kediler kasap olurdu.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "İş bilenin, kılıç kuşananın.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Kuş kanadıyla, insan arkadaşıyla.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Dostluk kantarla, alışveriş miskalle.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "İğneyi kendine, çuvaldızı başkasına batır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Azdan az, çoktan çok gider.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Her şeyin yenisi, dostun eskisi.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Her gecenin bir sabahı vardır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Her yokuşun bir inişi vardır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Umut fakirin ekmeğidir.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "İyilik eden iyilik bulur.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Bana arkadaşını söyle, sana kim olduğunu söyleyeyim.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Yalnız taş duvar olmaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Az veren candan, çok veren maldan.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Kişi kendinden bilir işi.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "İnsanın eti yenmez, derisi giyilmez; tatlı dilinden başka nesi var?",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Yol ile giden yorulmaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Kalem kılıçtan keskindir.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Kara gün kararıp kalmaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Atılan ok geri dönmez.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Sabır acıdır, meyvesi tatlıdır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Aç ayı oynamaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Yanlış hesap Bağdat'tan döner.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Bal bal demekle ağız tatlanmaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Eşek ölür kalır semeri, insan ölür kalır eseri.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Yarım hekim candan, yarım hoca dinden eder.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Boş teneke çok tıngırdar.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Bakarsan bağ, bakmazsan dağ olur.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Kendi gözündeki merteği görmez, elin gözündeki çöpü arar.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Baş başa vermeyince taş yerinden kalkmaz.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Gelin tanış olalım, işi kolay kılalım; sevelim sevilelim, dünya kimseye kalmaz.",
+      "by": "Yunus Emre"
+    },
+    {
+      "text": "İlim ilim bilmektir, ilim kendin bilmektir. Sen kendini bilmezsen, ya nice okumaktır.",
+      "by": "Yunus Emre"
+    },
+    {
+      "text": "Söz ola kese savaşı, söz ola kestire başı; söz ola ağulu aşı bal ile yağ ede bir söz.",
+      "by": "Yunus Emre"
+    },
+    {
+      "text": "Bir ben vardır bende, benden içeru.",
+      "by": "Yunus Emre"
+    },
+    {
+      "text": "Her dem yeni doğarız, bizden kim usanası.",
+      "by": "Yunus Emre"
+    },
+    {
+      "text": "Sen sana ne sanırsan, ayruğa da onu san.",
+      "by": "Yunus Emre"
+    },
+    {
+      "text": "Keleci bilen kişinin yüzün ak ede bir söz; sözü pişirip diyenin işin sağ ede bir söz.",
+      "by": "Yunus Emre"
+    },
+    {
+      "text": "Dünyada her şey için, medeniyet için, hayat için, muvaffakiyet için en hakiki mürşit ilimdir, fendir.",
+      "by": "Mustafa Kemal Atatürk"
+    },
+    {
+      "text": "Hiçbir şeye ihtiyacımız yok, yalnız bir şeye ihtiyacımız vardır: çalışkan olmak.",
+      "by": "Mustafa Kemal Atatürk"
+    },
+    {
+      "text": "Eline, diline, beline sahip ol.",
+      "by": "Bektaşi öğüdü"
+    },
+    {
+      "text": "Yaşamak bir ağaç gibi tek ve hür ve bir orman gibi kardeşçesine, bu hasret bizim.",
+      "by": "Nazım Hikmet"
+    },
+    {
+      "text": "Yaşamak şakaya gelmez, büyük bir ciddiyetle yaşayacaksın, bir sincap gibi mesela.",
+      "by": "Nazım Hikmet"
+    },
+    {
+      "text": "En güzel deniz henüz gidilmemiş olanıdır.",
+      "by": "Nazım Hikmet"
+    },
+    {
+      "text": "Ben yanmasam, sen yanmasan, biz yanmasak, nasıl çıkar karanlıklar aydınlığa?",
+      "by": "Nazım Hikmet"
+    },
+    {
+      "text": "Bedava yaşıyoruz, bedava; hava bedava, bulut bedava.",
+      "by": "Orhan Veli Kanık"
+    },
+    {
+      "text": "İstanbul'u dinliyorum, gözlerim kapalı.",
+      "by": "Orhan Veli Kanık"
+    },
+    {
+      "text": "Yaş otuz beş! Yolun yarısı eder.",
+      "by": "Cahit Sıtkı Tarancı"
+    },
+    {
+      "text": "Memleket isterim; gök mavi, dal yeşil, tarla sarı olsun.",
+      "by": "Cahit Sıtkı Tarancı"
+    },
+    {
+      "text": "Ne içindeyim zamanın, ne de büsbütün dışında.",
+      "by": "Ahmet Hamdi Tanpınar"
+    },
+    {
+      "text": "Uzun ince bir yoldayım, gidiyorum gündüz gece.",
+      "by": "Âşık Veysel"
+    },
+    {
+      "text": "Benim sadık yârim kara topraktır.",
+      "by": "Âşık Veysel"
+    },
+    {
+      "text": "Âyinesi iştir kişinin, lâfa bakılmaz.",
+      "by": "Ziya Paşa"
+    },
+    {
+      "text": "Bâkî kalan bu kubbede bir hoş sadâdır.",
+      "by": "Bâkî"
+    },
+    {
+      "text": "Hayat kısa, kuşlar uçuyor.",
+      "by": "Cemal Süreya"
+    },
+    {
+      "text": "Gelimli gidimli dünya, son ucu ölümlü dünya.",
+      "by": "Dede Korkut"
+    },
+    {
+      "text": "Bir insanı sevmekle başlayacak her şey.",
+      "by": "Sait Faik Abasıyanık"
+    },
+    {
+      "text": "Kalk, mutfağa git, kendine bir bardak su doldur.",
+      "by": ""
+    },
+    {
+      "text": "Omuzların kulaklarına mı yapıştı? Bırak düşsünler.",
+      "by": ""
+    },
+    {
+      "text": "Üç derin nefes al. Acelesi yok.",
+      "by": ""
+    },
+    {
+      "text": "Pencereden dışarı bak; gökyüzü bugün ne renk?",
+      "by": ""
+    },
+    {
+      "text": "Annene bir \"nasılsın\" yaz. Uzun olması gerekmez.",
+      "by": ""
+    },
+    {
+      "text": "Ayağa kalk, kollarını tavana doğru uzat.",
+      "by": ""
+    },
+    {
+      "text": "Gözlerini 20 saniye boyunca uzaktaki bir noktaya dikip dinlendir.",
+      "by": ""
+    },
+    {
+      "text": "Masandaki tek bir şeyi yerine koy. Sadece bir tane.",
+      "by": ""
+    },
+    {
+      "text": "Bir sayfa kitap oku. Bir sayfa yeter.",
+      "by": ""
+    },
+    {
+      "text": "Boynunu yavaşça sağa sola çevir.",
+      "by": ""
+    },
+    {
+      "text": "Biraz güneş al; balkona çık, yüzünü göğe çevir.",
+      "by": ""
+    },
+    {
+      "text": "Uykun mu geldi? Gerçekten yatmanın vakti olabilir.",
+      "by": ""
+    },
+    {
+      "text": "Telefonu başka bir odaya bırak, beş dakika sonra dön.",
+      "by": ""
+    },
+    {
+      "text": "Sırtını dikleştir, çeneni hafifçe içeri çek.",
+      "by": ""
+    },
+    {
+      "text": "En son ne zaman bir arkadaşını aradın? Şimdi iyi bir zaman.",
+      "by": ""
+    },
+    {
+      "text": "Kısa bir yürüyüş: binanın etrafında bir tur bile yeter.",
+      "by": ""
+    },
+    {
+      "text": "Bir şarkı aç ve sadece dinle. Başka hiçbir şey yapma.",
+      "by": ""
+    },
+    {
+      "text": "Ellerini yıka, yüzüne biraz soğuk su çarp.",
+      "by": ""
+    },
+    {
+      "text": "Bugün minnettar olduğun bir şeyi düşün.",
+      "by": ""
+    },
+    {
+      "text": "Bir meyve ye. Telefonsuz.",
+      "by": ""
+    },
+    {
+      "text": "Bulaşık yıkamak düşündüğünden daha rahatlatıcı olabilir.",
+      "by": ""
+    },
+    {
+      "text": "Gözlerini kapat ve on saniye boyunca etrafı dinle.",
+      "by": ""
+    },
+    {
+      "text": "Yatağını topla; küçük bir düzen, büyük bir rahatlama.",
+      "by": ""
+    },
+    {
+      "text": "Çiçeklerin suya ihtiyacı olabilir. Bir bak istersen.",
+      "by": ""
+    },
+    {
+      "text": "Bir kağıda aklındaki üç şeyi yaz.",
+      "by": ""
+    },
+    {
+      "text": "Parmaklarını aç kapa, bileklerini çevir. Ekran onları yordu.",
+      "by": ""
+    },
+    {
+      "text": "Merdivenleri bir kat çık in. Kalbin teşekkür eder.",
+      "by": ""
+    },
+    {
+      "text": "Bir çay demle, demlenmesini izle.",
+      "by": ""
+    },
+    {
+      "text": "Bugün hiç kahkaha attın mı? Seni güldüren birini ara.",
+      "by": ""
+    },
+    {
+      "text": "Karnın aç mı? Belki sıkılmıyorsun, sadece acıkmışsındır.",
+      "by": ""
+    },
+    {
+      "text": "Ayakkabılarını giy, kapının önüne kadar çık. Gerisi kendiliğinden gelir.",
+      "by": ""
+    },
+    {
+      "text": "Yanındaki kişiye bugününün nasıl geçtiğini sor.",
+      "by": ""
+    },
+    {
+      "text": "Bir dakika boyunca hiçbir şey yapma. Gerçekten hiçbir şey.",
+      "by": ""
+    },
+    {
+      "text": "Kollarını kendine dola, sıkıca sarıl. Garip ama işe yarıyor.",
+      "by": ""
+    },
+    {
+      "text": "Çekmecelerden birini düzenle. Sadece birini.",
+      "by": ""
+    },
+    {
+      "text": "Bir arkadaşına eski bir fotoğrafınızı gönder, o günü konuşun.",
+      "by": ""
+    },
+    {
+      "text": "Saat geç olduysa ekranı kapat, ışıkları kıs.",
+      "by": ""
+    },
+    {
+      "text": "Yarın için tek bir küçük hedef belirle.",
+      "by": ""
+    },
+    {
+      "text": "Ayaklarını yere bas, tabanlarını hisset.",
+      "by": ""
+    },
+    {
+      "text": "Pencereyi aç, odaya taze hava girsin.",
+      "by": ""
+    },
+    {
+      "text": "Bir bardak su daha. Evet, yine.",
+      "by": ""
+    },
+    {
+      "text": "Gözlerini birkaç kez yavaşça kırp. Kurumuşlardır.",
+      "by": ""
+    },
+    {
+      "text": "Telefonu ters çevir ve masaya bırak.",
+      "by": ""
+    },
+    {
+      "text": "En sevdiğin şarkıyı aç, bir dakika dans et. Kimse bakmıyor.",
+      "by": ""
+    },
+    {
+      "text": "Bir yemek tarifi seç ve bu akşam dene.",
+      "by": ""
+    },
+    {
+      "text": "Birine elle bir not yaz. Kalem kağıt, eski usul.",
+      "by": ""
+    },
+    {
+      "text": "Dışarıda bir ağaç bul ve ona bir süre bak.",
+      "by": ""
+    },
+    {
+      "text": "Kedine, köpeğine ya da bitkine biraz ilgi göster.",
+      "by": ""
+    },
+    {
+      "text": "Dedeni ya da nineni ara. Sesini duymak onlara iyi gelir.",
+      "by": ""
+    },
+    {
+      "text": "Belini sağa sola esnet; otururken bile olur.",
+      "by": ""
+    },
+    {
+      "text": "Bir bulmaca, bir sudoku, bir yapboz. Elini başka bir şeye ver.",
+      "by": ""
+    },
+    {
+      "text": "Bugün hiç dışarı çıktın mı? Beş dakikalık bir tur bile sayılır.",
+      "by": ""
+    },
+    {
+      "text": "Çenen kasılmış olabilir. Dişlerini ayır, dilini gevşet.",
+      "by": ""
+    },
+    {
+      "text": "Pencere kenarına otur ve geçenleri izle.",
+      "by": ""
+    },
+    {
+      "text": "Aklındaki o yarım işi beş dakikalığına aç.",
+      "by": ""
+    },
+    {
+      "text": "Bir sonraki öğününü düşün. Sana iyi gelecek bir şey olsun.",
+      "by": ""
+    },
+    {
+      "text": "Kahveni bu sefer telefona bakmadan iç.",
+      "by": ""
+    },
+    {
+      "text": "Yere uzan, tavana bak, sadece nefes al.",
+      "by": ""
+    },
+    {
+      "text": "Çamaşırları katla; zihnin de biraz toparlanır.",
+      "by": ""
+    },
+    {
+      "text": "Bir arkadaşına \"Seni düşündüm\" yaz. Hepsi bu.",
+      "by": ""
+    },
+    {
+      "text": "Kitaplığından rastgele bir kitap çek, bir paragraf oku.",
+      "by": ""
+    },
+    {
+      "text": "Ellerini ovuştur, sıcaklığını gözlerine koy.",
+      "by": ""
+    },
+    {
+      "text": "Bugün öğrendiğin bir şeyi birine anlat.",
+      "by": ""
+    },
+    {
+      "text": "Küçük bir gerinme molası: öne eğil, parmak uçlarına uzan.",
+      "by": ""
+    },
+    {
+      "text": "Uzun zamandır görmediğin birine kahve teklif et.",
+      "by": ""
+    },
+    {
+      "text": "Kalk, aynaya bak ve kendine bir gülümse.",
+      "by": ""
+    },
+    {
+      "text": "Günün en güzel anı neydi? Bir cümleyle yaz.",
+      "by": ""
+    },
+    {
+      "text": "Perdeyi arala; biraz aydınlık iyi gelir.",
+      "by": ""
+    },
+    {
+      "text": "Yarın erken kalkmak istiyorsan, yatmanın tam vakti.",
+      "by": ""
+    },
+    {
+      "text": "Telefonu şarja tak ve bir süre orada kalsın.",
+      "by": ""
+    },
+    {
+      "text": "Kafanı boşaltmak için birkaç dakika yürü.",
+      "by": ""
+    },
+    {
+      "text": "Bir defter aç ve aklından geçenleri yaz.",
+      "by": ""
+    },
+    {
+      "text": "Buzdolabına bir göz at; unutulmuş bir şey kalmış olabilir.",
+      "by": ""
+    },
+    {
+      "text": "Ayak bileklerini çevir, bacaklarını uzat.",
+      "by": ""
+    },
+    {
+      "text": "Komşuna selam ver. Tanışmadıysanız tanışın.",
+      "by": ""
+    },
+    {
+      "text": "Kulaklığını çıkar, gerçek sesleri dinle.",
+      "by": ""
+    },
+    {
+      "text": "Bir bulut seç ve neye benzediğini bul.",
+      "by": ""
+    },
+    {
+      "text": "Gözlüğünü bir sil; dünyayı da net görmek gerek.",
+      "by": ""
+    },
+    {
+      "text": "Bir enstrüman çalıyorsan, beş dakika tıngırdat.",
+      "by": ""
+    },
+    {
+      "text": "Bir şey çiz. Kötü olsun, hiç fark etmez.",
+      "by": ""
+    },
+    {
+      "text": "Dişlerini fırçala ve yatağa geç. Bugün yeterince uzundu.",
+      "by": ""
+    },
+    {
+      "text": "Birkaç şınav, birkaç mekik. Ya da sadece biraz zıpla.",
+      "by": ""
+    },
+    {
+      "text": "Hayalindeki tatili düşün ve küçük bir plan yap.",
+      "by": ""
+    },
+    {
+      "text": "Uzun süredir ertelediğin o mesajı şimdi yaz.",
+      "by": ""
+    },
+    {
+      "text": "Bir arkadaşına sesli mesaj bırak; yazıdan daha sıcak.",
+      "by": ""
+    },
+    {
+      "text": "Bir an dur: Şu an ne hissediyorsun?",
+      "by": ""
+    },
+    {
+      "text": "Odandaki bir eşyanın yerini değiştir; oda bile farklı görünür.",
+      "by": ""
+    },
+    {
+      "text": "Sıcak bir duş al, günü üstünden at.",
+      "by": ""
+    },
+    {
+      "text": "Bir fincan ıhlamur ya da papatya çayı, sonra uyku.",
+      "by": ""
+    },
+    {
+      "text": "Güneş batıyor olabilir. Pencereden bir bak.",
+      "by": ""
+    },
+    {
+      "text": "Bir dakika boyunca sadece nefeslerini say.",
+      "by": ""
+    },
+    {
+      "text": "Bugün kendin için güzel bir şey yap.",
+      "by": ""
+    },
+    {
+      "text": "Elini kalbinin üstüne koy, yavaşça nefes al.",
+      "by": ""
+    },
+    {
+      "text": "Elini yüzünü yıka, bir an kendine gel.",
+      "by": ""
+    },
+    {
+      "text": "Sevdiğin birine sarıl. Yanında değilse ara.",
+      "by": ""
+    },
+    {
+      "text": "Mutfağa gir, bir şey pişir. Basit bir şey olsun.",
+      "by": ""
+    },
+    {
+      "text": "Gözlerini ekrandan çek, odadaki en uzak şeye bak.",
+      "by": ""
+    },
+    {
+      "text": "Yeni bir kelime öğren; ister yabancı dilde, ister Türkçede.",
+      "by": ""
+    },
+    {
+      "text": "Dışarı çık, birkaç dakika gün ışığında dur.",
+      "by": ""
+    },
+    {
+      "text": "Parmak uçlarında yüksel, sonra in. On kere.",
+      "by": ""
+    },
+    {
+      "text": "Biraz sessizlik. Hiçbir şey açma.",
+      "by": ""
+    },
+    {
+      "text": "Sırtın ağrıyorsa bu bir işaret. Biraz kalk.",
+      "by": ""
+    },
+    {
+      "text": "Arkadaş grubuna buluşma öner. Gerçek bir masa, gerçek bir çay.",
+      "by": ""
+    },
+    {
+      "text": "Bir saksıya tohum ek ya da bir bitkini sula.",
+      "by": ""
+    },
+    {
+      "text": "Dolabındaki giymediğin bir şeyi bağış poşetine koy.",
+      "by": ""
+    },
+    {
+      "text": "Yarım kalan o kitaba geri dön.",
+      "by": ""
+    },
+    {
+      "text": "Bugün kaç adım attın? Birkaç yüz tane daha ekle.",
+      "by": ""
+    },
+    {
+      "text": "Bir bardak su, bir nefes, bir gülümseme. Sırası fark etmez.",
+      "by": ""
+    },
+    {
+      "text": "Avuçlarınla gözlerini kapat, biraz karanlıkta dinlensinler.",
+      "by": ""
+    },
+    {
+      "text": "Telefonu kucağından al, ellerini serbest bırak.",
+      "by": ""
+    },
+    {
+      "text": "Kafanda dönen düşünceyi bir kağıda dök.",
+      "by": ""
+    },
+    {
+      "text": "Ezberindeki bir şiiri içinden tekrar et.",
+      "by": ""
+    },
+    {
+      "text": "Kardeşine bir şaka anlat; biraz gülsün.",
+      "by": ""
+    },
+    {
+      "text": "Masanı sil, bardakları mutfağa götür.",
+      "by": ""
+    },
+    {
+      "text": "Yataktaysan telefonu uzağa koy ve gözlerini kapat.",
+      "by": ""
+    },
+    {
+      "text": "Bir dakikalığına balkona çık, sokağın sesini dinle.",
+      "by": ""
+    },
+    {
+      "text": "Bugün kimseye teşekkür ettin mi? Bir fırsat yarat.",
+      "by": ""
+    },
+    {
+      "text": "Akşam yürüyüşü için hâlâ geç değil.",
+      "by": ""
+    },
+    {
+      "text": "Omuzlarını birkaç kez geriye doğru çevir.",
+      "by": ""
+    },
+    {
+      "text": "Bu hafta sonu için gerçek bir plan yap. Ekransız olanından.",
+      "by": ""
+    },
+    {
+      "text": "Akış bitmez; gün biter.",
+      "by": ""
+    },
+    {
+      "text": "Başkalarının vitrinini kendi mutfağınla kıyaslama.",
+      "by": ""
+    },
+    {
+      "text": "Can sıkıntısı, zihninin sana bir şey söyleme biçimidir.",
+      "by": ""
+    },
+    {
+      "text": "Dikkatin, sahip olduğun en değerli şey. Kime verdiğine dikkat et.",
+      "by": ""
+    },
+    {
+      "text": "Kaydırdıkça hafiflemezsin; sadece zaman geçer.",
+      "by": ""
+    },
+    {
+      "text": "Hayat ekranın dışında, tam şu anda oluyor.",
+      "by": ""
+    },
+    {
+      "text": "Bir saatlik kaydırma, bir saatlik anı bırakmaz.",
+      "by": ""
+    },
+    {
+      "text": "Herkesin en iyi karesi, kimsenin bütün günü değil.",
+      "by": ""
+    },
+    {
+      "text": "Sıkılmak fena değil; yeni fikirler genelde oradan çıkar.",
+      "by": ""
+    },
+    {
+      "text": "Zaman harcanmaz, yaşanır. Hangisini seçiyorsun?",
+      "by": ""
+    },
+    {
+      "text": "Ekran sonsuz, senin günün değil.",
+      "by": ""
+    },
+    {
+      "text": "Başparmağın yorulmadan, gözlerin çoktan yoruldu.",
+      "by": ""
+    },
+    {
+      "text": "Daha fazla bilgi, daha fazla huzur demek değil.",
+      "by": ""
+    },
+    {
+      "text": "Ne kadar çok kaydırırsan, o kadar az hatırlarsın.",
+      "by": ""
+    },
+    {
+      "text": "Bugünün hatırlanacak anı muhtemelen bir videoda değil.",
+      "by": ""
+    },
+    {
+      "text": "Sessizlik boşluk değil, dinlenme alanıdır.",
+      "by": ""
+    },
+    {
+      "text": "Kıyaslamak, sevinci çalmanın en kısa yolu.",
+      "by": ""
+    },
+    {
+      "text": "Kimsenin hayatı göründüğü kadar parlak değil; seninki de sandığından güzel.",
+      "by": ""
+    },
+    {
+      "text": "Bir sonraki video, bir öncekinden daha iyi olmayacak.",
+      "by": ""
+    },
+    {
+      "text": "Uygulama seni tutmak için yapıldı; sen yaşamak için.",
+      "by": ""
+    },
+    {
+      "text": "Dikkatin dağıldıkça günün de dağılır.",
+      "by": ""
+    },
+    {
+      "text": "Her kaydırma küçük bir \"evet\". Bazen \"hayır\" demek de güzel.",
+      "by": ""
+    },
+    {
+      "text": "Hayatın en güzel anları genellikle çekilmeden geçer.",
+      "by": ""
+    },
+    {
+      "text": "Gerçek bağ beğeniyle değil, sohbetle kurulur.",
+      "by": ""
+    },
+    {
+      "text": "Telefon cebinde dururken de dünya dönüyor.",
+      "by": ""
+    },
+    {
+      "text": "Kafan doluysa ekran onu boşaltmaz; sadece üstünü örter.",
+      "by": ""
+    },
+    {
+      "text": "Sıradan bir gün, gerçekten yaşandığında hiç de sıradan değildir.",
+      "by": ""
+    },
+    {
+      "text": "Dikkat bir kas gibidir; kullandıkça güçlenir.",
+      "by": ""
+    },
+    {
+      "text": "Algoritma seni tanımaz; sadece neye takılacağını bilir.",
+      "by": ""
+    },
+    {
+      "text": "Bitmeyen bir şeyden doymayı beklemek yorucudur.",
+      "by": ""
+    },
+    {
+      "text": "Kendi hikâyeni yazmak, başkalarınınkini izlemekten güzeldir.",
+      "by": ""
+    },
+    {
+      "text": "Her an paylaşılmak zorunda değil; bazıları sadece yaşanmak için.",
+      "by": ""
+    },
+    {
+      "text": "Algoritma bugün sensiz de idare eder, merak etme.",
+      "by": ""
+    },
+    {
+      "text": "Ekran başında geçen bir akşam pek hatırlanmaz.",
+      "by": ""
+    },
+    {
+      "text": "Yavaşlamak geri kalmak değil.",
+      "by": ""
+    },
+    {
+      "text": "Reels yerinden kaçmaz; ama bu güzel akşam kaçabilir.",
+      "by": ""
+    },
+    {
+      "text": "Burada olmak, her yerde olmaya çalışmaktan iyidir.",
+      "by": ""
+    },
+    {
+      "text": "Beğeni sayısı senin değerini ölçmez.",
+      "by": ""
+    },
+    {
+      "text": "Merak güzel; ama her şeyi bilmek zorunda değilsin.",
+      "by": ""
+    },
+    {
+      "text": "Akış seni bekler; arkadaşların her zaman beklemez.",
+      "by": ""
+    },
+    {
+      "text": "Huzur bir uygulamada değil, bir nefeste.",
+      "by": ""
+    },
+    {
+      "text": "Kaydırmak kolay; durmak cesaret ister.",
+      "by": ""
+    },
+    {
+      "text": "Bugün bir şey kaçırdıysan, muhtemelen o kadar önemli değildi.",
+      "by": ""
+    },
+    {
+      "text": "Dünyanın bütün haberlerine yetişmek zorunda değilsin.",
+      "by": ""
+    },
+    {
+      "text": "Senin gerçeğin filtresiz ve bu çok güzel.",
+      "by": ""
+    },
+    {
+      "text": "Zihnin de bir oda; her gelen içeri girmesin.",
+      "by": ""
+    },
+    {
+      "text": "Asıl macera, telefonu bıraktığın yerde başlıyor.",
+      "by": ""
+    },
+    {
+      "text": "Kimse \"keşke biraz daha kaydırsaydım\" diye bir anı anlatmaz.",
+      "by": ""
+    },
+    {
+      "text": "Dikkatini nereye verirsen, hayatın orada büyür.",
+      "by": ""
+    },
+    {
+      "text": "Can sıkıntısına biraz izin ver; sana sürprizler hazırlar.",
+      "by": ""
+    },
+    {
+      "text": "Ekran ışığı güneşin yerini tutmaz.",
+      "by": ""
+    },
+    {
+      "text": "Bir yere bakmakla bir şeyi görmek aynı değil.",
+      "by": ""
+    },
+    {
+      "text": "Kendini başkalarının kurgusuyla ölçme.",
+      "by": ""
+    },
+    {
+      "text": "Yorgunluk kaydırarak geçmez; ancak dinlenerek.",
+      "by": ""
+    },
+    {
+      "text": "Sonsuz bir akış, sınırlı bir ömre fazla.",
+      "by": ""
+    },
+    {
+      "text": "Bir an dur. O an zaten yeterli.",
+      "by": ""
+    },
+    {
+      "text": "Hayat bir keşfet sayfası değil; keşfetmek için dışarı çıkmak gerek.",
+      "by": ""
+    },
+    {
+      "text": "Başkalarının tatili senin pazartesini küçültmesin.",
+      "by": ""
+    },
+    {
+      "text": "Birine gerçekten dikkat etmek, ona verebileceğin en güzel hediye.",
+      "by": ""
+    },
+    {
+      "text": "Bazen az bilmek, çok dinlenmektir.",
+      "by": ""
+    },
+    {
+      "text": "Her şeyi görmek isteyen, hiçbir şeyi tam göremez.",
+      "by": ""
+    },
+    {
+      "text": "Telefonun şarjı biter; seninki de.",
+      "by": ""
+    },
+    {
+      "text": "Gün küçük anların toplamıdır. Onları ekrana harcama.",
+      "by": ""
+    },
+    {
+      "text": "Mükemmel kareler, gerçek hayatın sadece bir köşesi.",
+      "by": ""
+    },
+    {
+      "text": "Gerçek dünya bildirim göndermez, ama hep oradadır.",
+      "by": ""
+    },
+    {
+      "text": "Yarınki sen, bugün bıraktığın telefona teşekkür edecek.",
+      "by": ""
+    },
+    {
+      "text": "Kendinle baş başa kalmak korkulacak bir şey değil.",
+      "by": ""
+    },
+    {
+      "text": "Kaydırdığın her dakika, başka bir şeyden çalınıyor.",
+      "by": ""
+    },
+    {
+      "text": "Dinlenmek de bir iş; hakkını ver.",
+      "by": ""
+    },
+    {
+      "text": "Bir ekranın ardında değil, bir pencerenin önünde ol.",
+      "by": ""
+    },
+    {
+      "text": "Hiçbir video, bir dostun kahkahası kadar komik değil.",
+      "by": ""
+    },
+    {
+      "text": "Sakin bir zihin, kalabalık bir akıştan doğmaz.",
+      "by": ""
+    },
+    {
+      "text": "Seni sen yapan izlediklerin değil, yaşadıkların.",
+      "by": ""
+    },
+    {
+      "text": "Bekleme anları boşluk değil; nefes aralarıdır.",
+      "by": ""
+    },
+    {
+      "text": "Ekranı kapatmak, dünyayı açmaktır.",
+      "by": ""
+    },
+    {
+      "text": "Herkes bir yere yetişiyor gibi; sen yetişmek zorunda değilsin.",
+      "by": ""
+    },
+    {
+      "text": "Bugün, tekrar izlenemeyen tek yayın.",
+      "by": ""
+    },
+    {
+      "text": "Az kaydır, çok yaşa.",
+      "by": ""
+    },
+    {
+      "text": "Gördüğün her hayat, kurgulanmış bir versiyon.",
+      "by": ""
+    },
+    {
+      "text": "Sıkılınca telefona uzanma; belki de sadece mola zamanıdır.",
+      "by": ""
+    },
+    {
+      "text": "Life is long if you know how to use it.",
+      "by": "Seneca"
+    },
+    {
+      "text": "While we are postponing, life speeds by.",
+      "by": "Seneca"
+    },
+    {
+      "text": "Hold every hour in your grasp. Lay hold of today's task, and you will not need to depend so much upon tomorrow's.",
+      "by": "Seneca"
+    },
+    {
+      "text": "Nothing, Lucilius, is ours, except time.",
+      "by": "Seneca"
+    },
+    {
+      "text": "Putting things off is the biggest waste of life: it snatches away each day as it comes, and denies us the present by promising the future.",
+      "by": "Seneca"
+    },
+    {
+      "text": "The greatest obstacle to living is expectancy, which hangs upon tomorrow and loses today.",
+      "by": "Seneca"
+    },
+    {
+      "text": "No one will bring back the years; no one will restore you to yourself.",
+      "by": "Seneca"
+    },
+    {
+      "text": "Learning how to live takes a whole life.",
+      "by": "Seneca"
+    },
+    {
+      "text": "You live as if you were destined to live forever; your own frailty never occurs to you.",
+      "by": "Seneca"
+    },
+    {
+      "text": "You act like mortals in all that you fear, and like immortals in all that you desire.",
+      "by": "Seneca"
+    },
+    {
+      "text": "Everywhere means nowhere.",
+      "by": "Seneca"
+    },
+    {
+      "text": "It is not the man who has too little, but the man who craves more, that is poor.",
+      "by": "Seneca"
+    },
+    {
+      "text": "Associate with those who will make a better man of you.",
+      "by": "Seneca"
+    },
+    {
+      "text": "We suffer more often in imagination than in reality.",
+      "by": "Seneca"
+    },
+    {
+      "text": "If a man does not know to which port he is sailing, no wind is favorable.",
+      "by": "Seneca"
+    },
+    {
+      "text": "Begin at once to live, and count each separate day as a separate life.",
+      "by": "Seneca"
+    },
+    {
+      "text": "As it is with a play, so it is with life: what matters is not how long the acting lasts, but how good it is.",
+      "by": "Seneca"
+    },
+    {
+      "text": "Until we have begun to go without them, we fail to realize how unnecessary many things are.",
+      "by": "Seneca"
+    },
+    {
+      "text": "The mind must be given relaxation; it will rise improved and sharper after a good break.",
+      "by": "Seneca"
+    },
+    {
+      "text": "Let us postpone nothing. Let us balance life's books each day.",
+      "by": "Seneca"
+    },
+    {
+      "text": "Whatever can happen at any time can happen today.",
+      "by": "Seneca"
+    },
+    {
+      "text": "Their leisure is not leisure, but busy idleness.",
+      "by": "Seneca"
+    },
+    {
+      "text": "The part of life we really live is small. For all the rest of existence is not life, but merely time.",
+      "by": "Seneca"
+    },
+    {
+      "text": "People are frugal in guarding their property, but when it comes to squandering time they are most wasteful of the one thing in which it is right to be stingy.",
+      "by": "Seneca"
+    },
+    {
+      "text": "No one sets a value on time; all use it lavishly as if it cost nothing.",
+      "by": "Seneca"
+    },
+    {
+      "text": "Life is divided into three periods: past, present and future. Of these, the present is short, the future is doubtful, the past is certain.",
+      "by": "Seneca"
+    },
+    {
+      "text": "You are arranging what lies in Fortune's control, and abandoning what lies in yours.",
+      "by": "Seneca"
+    },
+    {
+      "text": "The whole future lies in uncertainty: live immediately.",
+      "by": "Seneca"
+    },
+    {
+      "text": "What man can you show me who places any value on his time, who reckons the worth of each day, who understands that he is dying daily?",
+      "by": "Seneca"
+    },
+    {
+      "text": "A great part of life slips away while we do wrong, the greater part while we do nothing, and the whole of it while we do what is beside the point.",
+      "by": "Seneca"
+    },
+    {
+      "text": "The primary sign of a well-ordered mind is a man's ability to remain in one place and linger in his own company.",
+      "by": "Seneca"
+    },
+    {
+      "text": "A plant which is often moved cannot grow strong.",
+      "by": "Seneca"
+    },
+    {
+      "text": "If you live according to nature, you will never be poor; if you live according to opinion, you will never be rich.",
+      "by": "Seneca"
+    },
+    {
+      "text": "You need a change of soul rather than a change of climate.",
+      "by": "Seneca"
+    },
+    {
+      "text": "Every day ought to be regulated as if it closed the series, as if it rounded out and completed our existence.",
+      "by": "Seneca"
+    },
+    {
+      "text": "It is not because things are difficult that we do not dare; it is because we do not dare that they are difficult.",
+      "by": "Seneca"
+    },
+    {
+      "text": "Nothing is so damaging to good character as the habit of lounging at the games; for then vice steals subtly upon one through the avenue of pleasure.",
+      "by": "Seneca"
+    },
+    {
+      "text": "I come home more greedy, more ambitious, more self-indulgent, because I have been among the crowd.",
+      "by": "Seneca"
+    },
+    {
+      "text": "You could leave life right now. Let that determine what you do and say and think.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "Perform every act of your life as though it were your last.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "Limit the time to the present.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "Waste no more time arguing about what a good man should be. Be one.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "Such as are your habitual thoughts, such also will be the character of your mind; for the soul is dyed by the thoughts.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "If it is not right, do not do it; if it is not true, do not say it.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "Very little is needed to make a happy life; it is all within yourself, in your way of thinking.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "How much time he gains who does not look to see what his neighbour says or does or thinks.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "Nowhere can a man find a quieter or more untroubled retreat than in his own soul.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "Every man lives only this present moment; all the rest of his life is either past or uncertain.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "Do not act as if you were going to live ten thousand years. Death hangs over you. While you live, while it is in your power, be good.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "Time is a sort of river of passing events, and strong is its current.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "Look within. Within is the fountain of good, and it will ever bubble up, if you will ever dig.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "If you seek tranquility, do less. Or more accurately, do what's essential.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "Most of what we say and do is not essential. Ask yourself at every moment: is this necessary?",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "Do external things distract you? Then make time to learn something worthwhile, and stop letting yourself be pulled in all directions.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "Those who do not observe the movements of their own minds must of necessity be unhappy.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "Concentrate every minute on doing what's in front of you with precise and genuine seriousness.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "Stop drifting. Be your own rescuer while you still can.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "Remember how long you have been putting this off, how many extensions the gods gave you, and you didn't use them.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "Soon you will have forgotten all things; and soon all things will have forgotten you.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "Take away your opinion, and there is taken away the complaint, 'I have been harmed.'",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "The impediment to action advances action. What stands in the way becomes the way.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "Do not think so much of what you lack as of what you already have.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "Do not disturb yourself by picturing your life as a whole. Ask of each present thing: what is there in this that is unbearable?",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "We love ourselves more than other people, but care more about their opinion than our own.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "Do not waste the remainder of your life in thoughts about others.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "Never let the future disturb you. You will meet it, if you have to, with the same weapons of reason which today arm you against the present.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "A cucumber is bitter? Throw it away. There are briars in the road? Turn aside from them. That is enough.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "If you are distressed by anything external, the pain is not due to the thing itself but to your estimate of it; and this you can revoke at any moment.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "No one can lose either the past or the future; for how can anyone take from you what you do not have?",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "Some things are within our power, while others are not.",
+      "by": "Epictetus"
+    },
+    {
+      "text": "Men are disturbed not by things, but by the opinions about things.",
+      "by": "Epictetus"
+    },
+    {
+      "text": "If you want to improve, be content to be thought foolish and stupid.",
+      "by": "Epictetus"
+    },
+    {
+      "text": "It is impossible for a man to learn what he thinks he already knows.",
+      "by": "Epictetus"
+    },
+    {
+      "text": "Every habit and faculty is maintained and increased by the corresponding actions: the habit of walking by walking, of running by running.",
+      "by": "Epictetus"
+    },
+    {
+      "text": "If you would not be of an angry temper, then do not feed the habit.",
+      "by": "Epictetus"
+    },
+    {
+      "text": "Whatever you would make habitual, practice it; and if you would not make a thing habitual, do not practice it, but accustom yourself to something else.",
+      "by": "Epictetus"
+    },
+    {
+      "text": "No great thing is created suddenly, any more than a bunch of grapes or a fig.",
+      "by": "Epictetus"
+    },
+    {
+      "text": "How long are you going to wait before you demand the best for yourself?",
+      "by": "Epictetus"
+    },
+    {
+      "text": "Freedom is not procured by a full enjoyment of what is desired, but by controlling the desire.",
+      "by": "Epictetus"
+    },
+    {
+      "text": "Do not seek to have events happen as you want them to, but instead want them to happen as they do happen, and your life will go well.",
+      "by": "Epictetus"
+    },
+    {
+      "text": "It is difficulties that show what men are.",
+      "by": "Epictetus"
+    },
+    {
+      "text": "Let silence be the general rule, or let only what is necessary be said, and in few words.",
+      "by": "Epictetus"
+    },
+    {
+      "text": "On every occasion, remember to turn to yourself and ask what power you have for dealing with it.",
+      "by": "Epictetus"
+    },
+    {
+      "text": "Begin with little things. Is a little oil spilt? A little wine stolen? Say to yourself: this is the price paid for tranquility.",
+      "by": "Epictetus"
+    },
+    {
+      "text": "When you relax your attention for a while, do not imagine that you will recover it whenever you choose.",
+      "by": "Epictetus"
+    },
+    {
+      "text": "Practice yourself, for heaven's sake, in little things, and from there proceed to greater.",
+      "by": "Epictetus"
+    },
+    {
+      "text": "If you would be a good reader, read; if a writer, write.",
+      "by": "Epictetus"
+    },
+    {
+      "text": "Count the days on which you have not been angry. I used to be angry every day; now every other day; then every third, then every fourth.",
+      "by": "Epictetus"
+    },
+    {
+      "text": "Make the best use of what is in your power, and take the rest as it happens.",
+      "by": "Epictetus"
+    },
+    {
+      "text": "If you do something good with hard work, the labor passes but the good endures; if you do something shameful for pleasure, the pleasure passes but the shame endures.",
+      "by": "Musonius Rufus"
+    },
+    {
+      "text": "Virtue is not simply theoretical knowledge, but practical application as well.",
+      "by": "Musonius Rufus"
+    },
+    {
+      "text": "The beginning and foundation of self-control lies in restraint in eating and drinking.",
+      "by": "Musonius Rufus"
+    },
+    {
+      "text": "The unexamined life is not worth living.",
+      "by": "Socrates"
+    },
+    {
+      "text": "Are you not ashamed to care so much for wealth and reputation, while giving no thought to wisdom and truth and the state of your soul?",
+      "by": "Socrates"
+    },
+    {
+      "text": "How many things there are that I do not need!",
+      "by": "Socrates"
+    },
+    {
+      "text": "To have no wants is divine; to have as few as possible comes next to the divine.",
+      "by": "Socrates"
+    },
+    {
+      "text": "Give me beauty in the inward soul; and may the outward and inward man be at one.",
+      "by": "Plato"
+    },
+    {
+      "text": "The beginning is the most important part of the work.",
+      "by": "Plato"
+    },
+    {
+      "text": "The first and best of victories is to conquer oneself.",
+      "by": "Plato"
+    },
+    {
+      "text": "We become just by doing just acts, temperate by doing temperate acts, brave by doing brave acts.",
+      "by": "Aristotle"
+    },
+    {
+      "text": "It makes no small difference whether we form habits of one kind or another from our very youth; it makes a very great difference, or rather all the difference.",
+      "by": "Aristotle"
+    },
+    {
+      "text": "One swallow does not make a summer, nor does one day; and so too one day, or a short time, does not make a man blessed and happy.",
+      "by": "Aristotle"
+    },
+    {
+      "text": "Happiness is thought to depend on leisure; for we are busy that we may have leisure.",
+      "by": "Aristotle"
+    },
+    {
+      "text": "In everything, pleasure is most to be guarded against; for we do not judge it impartially.",
+      "by": "Aristotle"
+    },
+    {
+      "text": "The things we have to learn before we can do them, we learn by doing them.",
+      "by": "Aristotle"
+    },
+    {
+      "text": "The beginning is said to be half of the whole.",
+      "by": "Aristotle"
+    },
+    {
+      "text": "You cannot step twice into the same river, for other waters are ever flowing on to you.",
+      "by": "Heraclitus"
+    },
+    {
+      "text": "A man's character is his fate.",
+      "by": "Heraclitus"
+    },
+    {
+      "text": "Much learning does not teach understanding.",
+      "by": "Heraclitus"
+    },
+    {
+      "text": "The sun is new each day.",
+      "by": "Heraclitus"
+    },
+    {
+      "text": "It is hard to fight against desire; for whatever it wants, it buys at the cost of the soul.",
+      "by": "Heraclitus"
+    },
+    {
+      "text": "Those who are awake have one common world, but those asleep each turn aside into a private world.",
+      "by": "Heraclitus"
+    },
+    {
+      "text": "It is not good for men to get all they wish.",
+      "by": "Heraclitus"
+    },
+    {
+      "text": "I searched out myself.",
+      "by": "Heraclitus"
+    },
+    {
+      "text": "Nothing is enough for the man to whom enough is too little.",
+      "by": "Epicurus"
+    },
+    {
+      "text": "Do not spoil what you have by desiring what you have not; remember that what you now have was once among the things you only hoped for.",
+      "by": "Epicurus"
+    },
+    {
+      "text": "If you wish to make Pythocles rich, do not add to his money, but subtract from his desires.",
+      "by": "Epicurus"
+    },
+    {
+      "text": "We are born once and cannot be born twice. Yet you, who are not master of tomorrow, postpone your happiness. Life is wasted in delay.",
+      "by": "Epicurus"
+    },
+    {
+      "text": "Let no one be slow to seek wisdom when he is young nor weary in the search when he is old.",
+      "by": "Epicurus"
+    },
+    {
+      "text": "The wealth required by nature is limited and easy to procure; but the wealth required by vain ideals extends to infinity.",
+      "by": "Epicurus"
+    },
+    {
+      "text": "The greatest fruit of self-sufficiency is freedom.",
+      "by": "Epicurus"
+    },
+    {
+      "text": "The time when you should most of all withdraw into yourself is when you are forced to be in a crowd.",
+      "by": "Epicurus"
+    },
+    {
+      "text": "We do not choose every pleasure; we often pass over many pleasures when greater discomfort follows from them.",
+      "by": "Epicurus"
+    },
+    {
+      "text": "Of all the things wisdom provides for living one's entire life in happiness, the greatest by far is friendship.",
+      "by": "Epicurus"
+    },
+    {
+      "text": "Learning without thought is labor lost; thought without learning is perilous.",
+      "by": "Confucius"
+    },
+    {
+      "text": "When you know a thing, to hold that you know it; and when you do not know a thing, to allow that you do not know it: this is knowledge.",
+      "by": "Confucius"
+    },
+    {
+      "text": "It passes on just like this, not ceasing day or night!",
+      "by": "Confucius"
+    },
+    {
+      "text": "I daily examine myself on three points.",
+      "by": "Confucius"
+    },
+    {
+      "text": "Do not be desirous to have things done quickly. Haste prevents thoroughness; looking at small advantages prevents great affairs.",
+      "by": "Confucius"
+    },
+    {
+      "text": "What the superior man seeks is in himself. What the mean man seeks is in others.",
+      "by": "Confucius"
+    },
+    {
+      "text": "When we see men of worth, we should think of equaling them; when we see the contrary, we should turn inward and examine ourselves.",
+      "by": "Confucius"
+    },
+    {
+      "text": "To go beyond is as wrong as to fall short.",
+      "by": "Confucius"
+    },
+    {
+      "text": "With coarse rice to eat, water to drink, and my bent arm for a pillow, I still have joy in the midst of these things.",
+      "by": "Confucius"
+    },
+    {
+      "text": "If a man takes no thought about what is distant, he will find sorrow near at hand.",
+      "by": "Confucius"
+    },
+    {
+      "text": "By nature, men are nearly alike; by practice, they get to be wide apart.",
+      "by": "Confucius"
+    },
+    {
+      "text": "The superior man is calm and at ease; the small man is always full of anxiety.",
+      "by": "Confucius"
+    },
+    {
+      "text": "Is virtue a thing remote? I wish to be virtuous, and lo! virtue is at hand.",
+      "by": "Confucius"
+    },
+    {
+      "text": "When you have faults, do not fear to abandon them.",
+      "by": "Confucius"
+    },
+    {
+      "text": "Those whose strength is insufficient give up halfway. But you are drawing the line before you start.",
+      "by": "Confucius"
+    },
+    {
+      "text": "Knowing others is intelligence; knowing yourself is true wisdom. Mastering others is strength; mastering yourself is true power.",
+      "by": "Lao Tzu"
+    },
+    {
+      "text": "He who knows that enough is enough will always have enough.",
+      "by": "Lao Tzu"
+    },
+    {
+      "text": "There is no greater disaster than not knowing contentment.",
+      "by": "Lao Tzu"
+    },
+    {
+      "text": "The five colors blind the eye. The five tones deafen the ear. The five flavors dull the taste.",
+      "by": "Lao Tzu"
+    },
+    {
+      "text": "Racing and hunting madden the mind. Precious things lead one astray.",
+      "by": "Lao Tzu"
+    },
+    {
+      "text": "Do you have the patience to wait till your mud settles and the water is clear?",
+      "by": "Lao Tzu"
+    },
+    {
+      "text": "Know contentment and you will suffer no disgrace; know when to stop and you will meet no danger.",
+      "by": "Lao Tzu"
+    },
+    {
+      "text": "Thirty spokes share one hub; it is the empty center that makes the wheel useful.",
+      "by": "Lao Tzu"
+    },
+    {
+      "text": "Deal with the difficult while it is still easy; deal with the great while it is still small.",
+      "by": "Lao Tzu"
+    },
+    {
+      "text": "A tree as great as a man's embrace springs from a tiny shoot; a terrace nine stories high begins with a pile of earth.",
+      "by": "Lao Tzu"
+    },
+    {
+      "text": "Manifest plainness, embrace simplicity, reduce selfishness, have few desires.",
+      "by": "Lao Tzu"
+    },
+    {
+      "text": "In the pursuit of learning, every day something is added. In the practice of the Tao, every day something is dropped.",
+      "by": "Lao Tzu"
+    },
+    {
+      "text": "He who stands on tiptoe does not stand firm; he who strides does not walk far.",
+      "by": "Lao Tzu"
+    },
+    {
+      "text": "Fill your bowl to the brim and it will spill. Keep sharpening your knife and it will blunt.",
+      "by": "Lao Tzu"
+    },
+    {
+      "text": "The heavy is the root of the light; stillness is the master of restlessness.",
+      "by": "Lao Tzu"
+    },
+    {
+      "text": "Attain the utmost emptiness; hold firmly to stillness.",
+      "by": "Lao Tzu"
+    },
+    {
+      "text": "He who is content is rich.",
+      "by": "Lao Tzu"
+    },
+    {
+      "text": "The fish trap exists because of the fish; once you've gotten the fish, you can forget the trap.",
+      "by": "Zhuangzi"
+    },
+    {
+      "text": "Your life has a limit, but knowledge has none. If you use what is limited to pursue what has no limit, you will be in danger.",
+      "by": "Zhuangzi"
+    },
+    {
+      "text": "The Perfect Man uses his mind like a mirror: going after nothing, welcoming nothing, responding but not storing.",
+      "by": "Zhuangzi"
+    },
+    {
+      "text": "Don't listen with your ears, listen with your mind. No, don't listen with your mind, but listen with your spirit.",
+      "by": "Zhuangzi"
+    },
+    {
+      "text": "The tailorbird builds its nest in the deep wood, but uses no more than one branch. The mole drinks at the river, but takes no more than a bellyful.",
+      "by": "Zhuangzi"
+    },
+    {
+      "text": "Everyone knows the usefulness of the useful, but no one knows the usefulness of the useless.",
+      "by": "Zhuangzi"
+    },
+    {
+      "text": "Great understanding is broad and unhurried; little understanding is cramped and busy.",
+      "by": "Zhuangzi"
+    },
+    {
+      "text": "Whenever I come to a complicated place, I tell myself to watch out and be careful, keep my eyes on what I'm doing, and work very slowly.",
+      "by": "Zhuangzi"
+    },
+    {
+      "text": "Men do not mirror themselves in running water; they mirror themselves in still water.",
+      "by": "Zhuangzi"
+    },
+    {
+      "text": "Mind precedes all mental states. Mind is their chief; they are all mind-wrought.",
+      "by": "Dhammapada"
+    },
+    {
+      "text": "Heedfulness is the path to the Deathless. Heedlessness is the path to death. The heedful die not; the heedless are as if dead already.",
+      "by": "Dhammapada"
+    },
+    {
+      "text": "Just as a fletcher straightens an arrow shaft, so the wise straighten the mind, so fickle and unsteady, so difficult to guard.",
+      "by": "Dhammapada"
+    },
+    {
+      "text": "Wonderful it is to train the mind, so swift, so hard to restrain, seizing whatever it desires. A tamed mind brings happiness.",
+      "by": "Dhammapada"
+    },
+    {
+      "text": "Better than a thousand useless words is one useful word, hearing which one attains peace.",
+      "by": "Dhammapada"
+    },
+    {
+      "text": "Though one may conquer a thousand times a thousand men in battle, yet he is the noblest victor who conquers himself.",
+      "by": "Dhammapada"
+    },
+    {
+      "text": "Better it is to live one day wise and meditative than to live a hundred years foolish and uncontrolled.",
+      "by": "Dhammapada"
+    },
+    {
+      "text": "Do not underestimate the good, thinking it will not come to you. Drop by drop is the water pot filled.",
+      "by": "Dhammapada"
+    },
+    {
+      "text": "As rain penetrates a badly thatched house, so passion penetrates an undeveloped mind.",
+      "by": "Dhammapada"
+    },
+    {
+      "text": "There is no fire like lust, no grip like hatred, no net like delusion, no river like craving.",
+      "by": "Dhammapada"
+    },
+    {
+      "text": "From craving springs grief, from craving springs fear. For one wholly free from craving there is no grief, much less fear.",
+      "by": "Dhammapada"
+    },
+    {
+      "text": "Health is the greatest gift, contentment the greatest wealth.",
+      "by": "Dhammapada"
+    },
+    {
+      "text": "Arise! Do not be heedless!",
+      "by": "Dhammapada"
+    },
+    {
+      "text": "By effort and heedfulness, discipline and self-mastery, let the wise make for themselves an island which no flood can overwhelm.",
+      "by": "Dhammapada"
+    },
+    {
+      "text": "As a solid rock is not shaken by the wind, so the wise are not shaken by praise or blame.",
+      "by": "Dhammapada"
+    },
+    {
+      "text": "Like a beautiful flower full of color but without fragrance are the fine words of one who does not practice them.",
+      "by": "Dhammapada"
+    },
+    {
+      "text": "The mind is hard to perceive, extremely subtle, and wanders wherever it likes. Let the wise guard it; a guarded mind brings happiness.",
+      "by": "Dhammapada"
+    },
+    {
+      "text": "One is one's own refuge; who else could be the refuge?",
+      "by": "Dhammapada"
+    },
+    {
+      "text": "Whoever was heedless before and afterwards is heedful lights up this world like the moon freed from clouds.",
+      "by": "Dhammapada"
+    },
+    {
+      "text": "To every thing there is a season, and a time to every purpose under the heaven.",
+      "by": "Ecclesiastes"
+    },
+    {
+      "text": "The eye is not satisfied with seeing, nor the ear filled with hearing.",
+      "by": "Ecclesiastes"
+    },
+    {
+      "text": "Better is a handful with quietness, than both hands full with travail and vexation of spirit.",
+      "by": "Ecclesiastes"
+    },
+    {
+      "text": "Whatsoever thy hand findeth to do, do it with thy might.",
+      "by": "Ecclesiastes"
+    },
+    {
+      "text": "He that observeth the wind shall not sow; and he that regardeth the clouds shall not reap.",
+      "by": "Ecclesiastes"
+    },
+    {
+      "text": "Of making many books there is no end; and much study is a weariness of the flesh.",
+      "by": "Ecclesiastes"
+    },
+    {
+      "text": "Better is the sight of the eyes than the wandering of the desire.",
+      "by": "Ecclesiastes"
+    },
+    {
+      "text": "A time to keep silence, and a time to speak.",
+      "by": "Ecclesiastes"
+    },
+    {
+      "text": "In the morning sow thy seed, and in the evening withhold not thine hand.",
+      "by": "Ecclesiastes"
+    },
+    {
+      "text": "Truly the light is sweet, and a pleasant thing it is for the eyes to behold the sun.",
+      "by": "Ecclesiastes"
+    },
+    {
+      "text": "Be not rash with thy mouth; let thy words be few.",
+      "by": "Ecclesiastes"
+    },
+    {
+      "text": "All is vanity and vexation of spirit.",
+      "by": "Ecclesiastes"
+    },
+    {
+      "text": "Listen to this reed, how it complains: it is telling a tale of separations.",
+      "by": "Rumi"
+    },
+    {
+      "text": "I went to the woods because I wished to live deliberately, to front only the essential facts of life.",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "Our life is frittered away by detail. Simplify, simplify.",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "As if you could kill time without injuring eternity.",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "Time is but the stream I go a-fishing in.",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "I never found the companion that was so companionable as solitude.",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "The cost of a thing is the amount of what I will call life which is required to be exchanged for it, immediately or in the long run.",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "Men have become the tools of their tools.",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "It is not enough to be industrious; so are the ants. What are you industrious about?",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "We must learn to reawaken and keep ourselves awake, not by mechanical aids, but by an infinite expectation of the dawn.",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "To affect the quality of the day, that is the highest of arts.",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "Read the best books first, or you may not have a chance to read them at all.",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "I wanted to live deep and suck out all the marrow of life.",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "Let us spend one day as deliberately as Nature, and not be thrown off the track by every nutshell and mosquito's wing that falls on the rails.",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "A man is rich in proportion to the number of things which he can afford to let alone.",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "Only that day dawns to which we are awake.",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "I love a broad margin to my life.",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "Our inventions are wont to be pretty toys, which distract our attention from serious things. They are but improved means to an unimproved end.",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "Hardly a man takes a half-hour's nap after dinner, but when he wakes he holds up his head and asks, 'What's the news?'",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "I am sure that I never read any memorable news in a newspaper.",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "To be awake is to be alive.",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "If you have built castles in the air, your work need not be lost; that is where they should be. Now put the foundations under them.",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "However mean your life is, meet it and live it; do not shun it and call it hard names.",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "Love your life, poor as it is.",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "Morning is when I am awake and there is a dawn in me.",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "Write it on your heart that every day is the best day in the year.",
+      "by": "Ralph Waldo Emerson"
+    },
+    {
+      "text": "The years teach much which the days never know.",
+      "by": "Ralph Waldo Emerson"
+    },
+    {
+      "text": "The great man is he who in the midst of the crowd keeps with perfect sweetness the independence of solitude.",
+      "by": "Ralph Waldo Emerson"
+    },
+    {
+      "text": "Nothing can bring you peace but yourself.",
+      "by": "Ralph Waldo Emerson"
+    },
+    {
+      "text": "Envy is ignorance; imitation is suicide.",
+      "by": "Ralph Waldo Emerson"
+    },
+    {
+      "text": "Life only avails, not the having lived.",
+      "by": "Ralph Waldo Emerson"
+    },
+    {
+      "text": "Books are the best of things, well used; abused, among the worst.",
+      "by": "Ralph Waldo Emerson"
+    },
+    {
+      "text": "This time, like all times, is a very good one, if we but know what to do with it.",
+      "by": "Ralph Waldo Emerson"
+    },
+    {
+      "text": "Things are in the saddle, and ride mankind.",
+      "by": "Ralph Waldo Emerson"
+    },
+    {
+      "text": "To fill the hour, that is happiness.",
+      "by": "Ralph Waldo Emerson"
+    },
+    {
+      "text": "Since our office is with moments, let us husband them.",
+      "by": "Ralph Waldo Emerson"
+    },
+    {
+      "text": "Five minutes of today are worth as much to me as five minutes in the next millennium.",
+      "by": "Ralph Waldo Emerson"
+    },
+    {
+      "text": "One of the illusions is that the present hour is not the critical, decisive hour.",
+      "by": "Ralph Waldo Emerson"
+    },
+    {
+      "text": "One ought, every day at least, to hear a little song, read a good poem, see a fine picture, and, if it were possible, to speak a few reasonable words.",
+      "by": "Johann Wolfgang von Goethe"
+    },
+    {
+      "text": "A talent is formed in stillness, a character in the stream of the world.",
+      "by": "Johann Wolfgang von Goethe"
+    },
+    {
+      "text": "Knowing is not enough; we must apply. Willing is not enough; we must do.",
+      "by": "Johann Wolfgang von Goethe"
+    },
+    {
+      "text": "Make use of time, it glides away so fast; yet method teaches you to win time.",
+      "by": "Johann Wolfgang von Goethe"
+    },
+    {
+      "text": "Life is not long, and too much of it must not pass in idle deliberation how it shall be spent.",
+      "by": "Samuel Johnson"
+    },
+    {
+      "text": "Idleness is a disease which must be combated.",
+      "by": "Samuel Johnson"
+    },
+    {
+      "text": "A man ought to read just as inclination leads him; for what he reads as a task will do him little good.",
+      "by": "Samuel Johnson"
+    },
+    {
+      "text": "The true art of memory is the art of attention.",
+      "by": "Samuel Johnson"
+    },
+    {
+      "text": "Curiosity is one of the permanent and certain characteristics of a vigorous mind.",
+      "by": "Samuel Johnson"
+    },
+    {
+      "text": "Few things are impossible to diligence and skill. Great works are performed not by strength, but by perseverance.",
+      "by": "Samuel Johnson"
+    },
+    {
+      "text": "To do nothing is in every man's power; we can never want an opportunity of omitting duties.",
+      "by": "Samuel Johnson"
+    },
+    {
+      "text": "Dost thou love life? Then do not squander time, for that's the stuff life is made of.",
+      "by": "Benjamin Franklin"
+    },
+    {
+      "text": "Have you somewhat to do tomorrow, do it today.",
+      "by": "Benjamin Franklin"
+    },
+    {
+      "text": "One today is worth two tomorrows.",
+      "by": "Benjamin Franklin"
+    },
+    {
+      "text": "Leisure is time for doing something useful; this leisure the diligent man will obtain, but the lazy man never.",
+      "by": "Benjamin Franklin"
+    },
+    {
+      "text": "Sloth, like rust, consumes faster than labour wears, while the used key is always bright.",
+      "by": "Benjamin Franklin"
+    },
+    {
+      "text": "Diligence is the mother of good luck.",
+      "by": "Benjamin Franklin"
+    },
+    {
+      "text": "Little strokes fell great oaks.",
+      "by": "Benjamin Franklin"
+    },
+    {
+      "text": "Well done is better than well said.",
+      "by": "Benjamin Franklin"
+    },
+    {
+      "text": "Since thou art not sure of a minute, throw not away an hour.",
+      "by": "Benjamin Franklin"
+    },
+    {
+      "text": "If time be of all things the most precious, wasting time must be the greatest prodigality.",
+      "by": "Benjamin Franklin"
+    },
+    {
+      "text": "Drive thy business, or it will drive thee.",
+      "by": "Benjamin Franklin"
+    },
+    {
+      "text": "Employ thy time well, if thou meanest to gain leisure.",
+      "by": "Benjamin Franklin"
+    },
+    {
+      "text": "What we call time enough always proves little enough.",
+      "by": "Benjamin Franklin"
+    },
+    {
+      "text": "Be always ashamed to catch thyself idle.",
+      "by": "Benjamin Franklin"
+    },
+    {
+      "text": "Hide not your talents, they for use were made. What's a sun-dial in the shade?",
+      "by": "Benjamin Franklin"
+    },
+    {
+      "text": "Read much, but not many books.",
+      "by": "Benjamin Franklin"
+    },
+    {
+      "text": "Wish not so much to live long as to live well.",
+      "by": "Benjamin Franklin"
+    },
+    {
+      "text": "A life of leisure and a life of laziness are two things.",
+      "by": "Benjamin Franklin"
+    },
+    {
+      "text": "Lose no time; be always employ'd in something useful; cut off all unnecessary actions.",
+      "by": "Benjamin Franklin"
+    },
+    {
+      "text": "Resolve to perform what you ought; perform without fail what you resolve.",
+      "by": "Benjamin Franklin"
+    },
+    {
+      "text": "The morning question: What good shall I do this day?",
+      "by": "Benjamin Franklin"
+    },
+    {
+      "text": "My trade and my art is living.",
+      "by": "Michel de Montaigne"
+    },
+    {
+      "text": "When I dance, I dance; when I sleep, I sleep.",
+      "by": "Michel de Montaigne"
+    },
+    {
+      "text": "We must reserve a back shop all our own, entirely free, in which to establish our real liberty and our principal retreat and solitude.",
+      "by": "Michel de Montaigne"
+    },
+    {
+      "text": "The greatest thing in the world is to know how to belong to oneself.",
+      "by": "Michel de Montaigne"
+    },
+    {
+      "text": "Have you been able to think out and manage your own life? You have done the greatest task of all.",
+      "by": "Michel de Montaigne"
+    },
+    {
+      "text": "Our great and glorious masterpiece is to live appropriately.",
+      "by": "Michel de Montaigne"
+    },
+    {
+      "text": "The utility of living lies not in the length of days, but in the use we make of them; a man may have lived long, and yet lived but a little.",
+      "by": "Michel de Montaigne"
+    },
+    {
+      "text": "There is no knowledge so hard to acquire as the knowledge of how to live this life well and naturally.",
+      "by": "Michel de Montaigne"
+    },
+    {
+      "text": "The soul that has no fixed goal loses itself; for, as they say, to be everywhere is to be nowhere.",
+      "by": "Michel de Montaigne"
+    },
+    {
+      "text": "We are never at home, we are always beyond. Fear, desire, hope, project us toward the future.",
+      "by": "Michel de Montaigne"
+    },
+    {
+      "text": "I want death to find me planting my cabbages.",
+      "by": "Michel de Montaigne"
+    },
+    {
+      "text": "Life should be an aim unto itself, a purpose unto itself.",
+      "by": "Michel de Montaigne"
+    },
+    {
+      "text": "Not being able to govern events, I govern myself.",
+      "by": "Michel de Montaigne"
+    },
+    {
+      "text": "All the unhappiness of men arises from one single fact, that they cannot stay quietly in their own chamber.",
+      "by": "Blaise Pascal"
+    },
+    {
+      "text": "We wander in the times which are not ours, and do not think of the only one which belongs to us.",
+      "by": "Blaise Pascal"
+    },
+    {
+      "text": "So we never live, but we hope to live; and, as we are always preparing to be happy, it is inevitable we should never be so.",
+      "by": "Blaise Pascal"
+    },
+    {
+      "text": "The only thing which consoles us for our miseries is diversion, and yet this is the greatest of our miseries.",
+      "by": "Blaise Pascal"
+    },
+    {
+      "text": "Man is but a reed, the most feeble thing in nature; but he is a thinking reed.",
+      "by": "Blaise Pascal"
+    },
+    {
+      "text": "Nothing is so insufferable to man as to be completely at rest, without passions, without business, without diversion, without study.",
+      "by": "Blaise Pascal"
+    },
+    {
+      "text": "Small things console us because small things afflict us.",
+      "by": "Blaise Pascal"
+    },
+    {
+      "text": "All our dignity consists, then, in thought. Let us endeavour then to think well.",
+      "by": "Blaise Pascal"
+    },
+    {
+      "text": "Men so much love noise and stir... the pleasure of solitude is a thing incomprehensible.",
+      "by": "Blaise Pascal"
+    },
+    {
+      "text": "The sensibility of man to trifles, and his insensibility to great things, indicates a strange inversion.",
+      "by": "Blaise Pascal"
+    },
+    {
+      "text": "Let each one examine his thoughts, and he will find them all occupied with the past and the future. We scarcely ever think of the present.",
+      "by": "Blaise Pascal"
+    },
+    {
+      "text": "Those who apply themselves too much to little things often become incapable of great ones.",
+      "by": "François de La Rochefoucauld"
+    },
+    {
+      "text": "We are so accustomed to disguise ourselves to others that in the end we become disguised to ourselves.",
+      "by": "François de La Rochefoucauld"
+    },
+    {
+      "text": "When we cannot find peace in ourselves, it is useless to seek it elsewhere.",
+      "by": "François de La Rochefoucauld"
+    },
+    {
+      "text": "We would rather speak ill of ourselves than not talk of ourselves at all.",
+      "by": "François de La Rochefoucauld"
+    },
+    {
+      "text": "Our envy always lasts longer than the happiness of those we envy.",
+      "by": "François de La Rochefoucauld"
+    },
+    {
+      "text": "We usually praise only to be praised.",
+      "by": "François de La Rochefoucauld"
+    },
+    {
+      "text": "Remember then: there is only one time that is important. Now! It is the most important time because it is the only time when we have any power.",
+      "by": "Leo Tolstoy"
+    },
+    {
+      "text": "The strongest of all warriors are these two: Time and Patience.",
+      "by": "Leo Tolstoy"
+    },
+    {
+      "text": "Ivan Ilyich's life had been most simple and most ordinary and therefore most terrible.",
+      "by": "Leo Tolstoy"
+    },
+    {
+      "text": "Man is a creature that can get accustomed to anything, and I think that is the best definition of him.",
+      "by": "Fyodor Dostoevsky"
+    },
+    {
+      "text": "Above all, don't lie to yourself.",
+      "by": "Fyodor Dostoevsky"
+    },
+    {
+      "text": "For the secret of man's being is not only to live but to have something to live for.",
+      "by": "Fyodor Dostoevsky"
+    },
+    {
+      "text": "I would turn every minute into an age; I would lose nothing, I would count every moment as it passed, I would waste nothing!",
+      "by": "Fyodor Dostoevsky"
+    },
+    {
+      "text": "Life can only be understood backwards; but it must be lived forwards.",
+      "by": "Søren Kierkegaard"
+    },
+    {
+      "text": "Boredom is the root of all evil.",
+      "by": "Søren Kierkegaard"
+    },
+    {
+      "text": "Of all ridiculous things the most ridiculous seems to me, to be busy.",
+      "by": "Søren Kierkegaard"
+    },
+    {
+      "text": "Purity of heart is to will one thing.",
+      "by": "Søren Kierkegaard"
+    },
+    {
+      "text": "Above all, do not lose your desire to walk: every day I walk myself into a state of well-being and walk away from every illness.",
+      "by": "Søren Kierkegaard"
+    },
+    {
+      "text": "The crowd is untruth.",
+      "by": "Søren Kierkegaard"
+    },
+    {
+      "text": "What I really need is to get clear about what I am to do, not what I must know.",
+      "by": "Søren Kierkegaard"
+    },
+    {
+      "text": "Most men pursue pleasure with such breathless haste that they hurry past it.",
+      "by": "Søren Kierkegaard"
+    },
+    {
+      "text": "If we have our own why of life, we shall get along with almost any how.",
+      "by": "Friedrich Nietzsche"
+    },
+    {
+      "text": "Only thoughts reached by walking have value.",
+      "by": "Friedrich Nietzsche"
+    },
+    {
+      "text": "Whoever does not have two-thirds of his day for himself is a slave, whatever he may be otherwise: statesman, businessman, official, or scholar.",
+      "by": "Friedrich Nietzsche"
+    },
+    {
+      "text": "Even now one is ashamed of resting, and prolonged reflection almost gives people a bad conscience.",
+      "by": "Friedrich Nietzsche"
+    },
+    {
+      "text": "From lack of calm, our civilization is turning into a new barbarism. At no time have the active, that is, the restless, been more highly prized.",
+      "by": "Friedrich Nietzsche"
+    },
+    {
+      "text": "Learning to see: accustoming the eye to calmness, to patience, to letting things come up to it.",
+      "by": "Friedrich Nietzsche"
+    },
+    {
+      "text": "What does your conscience say? 'You shall become the person you are.'",
+      "by": "Friedrich Nietzsche"
+    },
+    {
+      "text": "Isn't life a hundred times too short for us to bore ourselves?",
+      "by": "Friedrich Nietzsche"
+    },
+    {
+      "text": "It teaches to read well, that is to say, to read slowly, deeply, looking cautiously before and aft, with reservations, with doors left open.",
+      "by": "Friedrich Nietzsche"
+    },
+    {
+      "text": "The press, the machine, the railway, the telegraph are premises whose thousand-year conclusion no one has yet dared to draw.",
+      "by": "Friedrich Nietzsche"
+    },
+    {
+      "text": "When we read, another person thinks for us: we merely repeat his mental process.",
+      "by": "Arthur Schopenhauer"
+    },
+    {
+      "text": "A man can be himself only so long as he is alone; and if he does not love solitude, he will not love freedom; for it is only when he is alone that he is really free.",
+      "by": "Arthur Schopenhauer"
+    },
+    {
+      "text": "Ordinary people think merely how they shall spend their time; a man of any talent tries to use it.",
+      "by": "Arthur Schopenhauer"
+    },
+    {
+      "text": "The two foes of human happiness are pain and boredom.",
+      "by": "Arthur Schopenhauer"
+    },
+    {
+      "text": "Buying books would be a good thing if one could also buy the time to read them in; but as a rule the purchase of books is mistaken for the appropriation of their contents.",
+      "by": "Arthur Schopenhauer"
+    },
+    {
+      "text": "We seldom think of what we have but always of what we lack.",
+      "by": "Arthur Schopenhauer"
+    },
+    {
+      "text": "Each day is a little life: every waking and rising a little birth, every fresh morning a little youth, every going to rest and sleep a little death.",
+      "by": "Arthur Schopenhauer"
+    },
+    {
+      "text": "My experience is what I agree to attend to. Only those items which I notice shape my mind.",
+      "by": "William James"
+    },
+    {
+      "text": "Focalization, concentration, of consciousness are of its essence. It implies withdrawal from some things in order to deal effectively with others.",
+      "by": "William James"
+    },
+    {
+      "text": "The faculty of voluntarily bringing back a wandering attention, over and over again, is the very root of judgment, character, and will.",
+      "by": "William James"
+    },
+    {
+      "text": "The great thing, then, in all education, is to make our nervous system our ally instead of our enemy.",
+      "by": "William James"
+    },
+    {
+      "text": "Never suffer an exception to occur till the new habit is securely rooted in your life.",
+      "by": "William James"
+    },
+    {
+      "text": "Seize the very first possible opportunity to act on every resolution you make.",
+      "by": "William James"
+    },
+    {
+      "text": "Keep the faculty of effort alive in you by a little gratuitous exercise every day.",
+      "by": "William James"
+    },
+    {
+      "text": "Could the young but realize how soon they will become mere walking bundles of habits, they would give more heed to their conduct while in the plastic state.",
+      "by": "William James"
+    },
+    {
+      "text": "Habit is thus the enormous fly-wheel of society.",
+      "by": "William James"
+    },
+    {
+      "text": "There is no more miserable human being than one in whom nothing is habitual but indecision.",
+      "by": "William James"
+    },
+    {
+      "text": "We are spinning our own fates, good or evil, and never to be undone.",
+      "by": "William James"
+    },
+    {
+      "text": "Every smallest stroke of virtue or of vice leaves its never so little scar.",
+      "by": "William James"
+    },
+    {
+      "text": "If you withdraw yourself from unnecessary talk and idle visits, and from listening to news and gossip, you will find time enough for good meditation.",
+      "by": "Thomas à Kempis"
+    },
+    {
+      "text": "In the cell thou shalt find what abroad thou shalt too often lose.",
+      "by": "Thomas à Kempis"
+    },
+    {
+      "text": "The cell continually dwelt in groweth sweet.",
+      "by": "Thomas à Kempis"
+    },
+    {
+      "text": "O how quickly the glory of the world passes away!",
+      "by": "Thomas à Kempis"
+    },
+    {
+      "text": "At the Day of Judgement we shall not be asked what we have read, but what we have done.",
+      "by": "Thomas à Kempis"
+    },
+    {
+      "text": "Habit is overcome by habit.",
+      "by": "Thomas à Kempis"
+    },
+    {
+      "text": "If every year we would root out one vice, we should soon become perfect men.",
+      "by": "Thomas à Kempis"
+    },
+    {
+      "text": "Many words do not satisfy the soul.",
+      "by": "Thomas à Kempis"
+    },
+    {
+      "text": "Some books are to be tasted, others to be swallowed, and some few to be chewed and digested.",
+      "by": "Francis Bacon"
+    },
+    {
+      "text": "Reading maketh a full man; conference a ready man; and writing an exact man.",
+      "by": "Francis Bacon"
+    },
+    {
+      "text": "To choose time is to save time.",
+      "by": "Francis Bacon"
+    },
+    {
+      "text": "Read not to contradict and confute; nor to believe and take for granted; nor to find talk and discourse; but to weigh and consider.",
+      "by": "Francis Bacon"
+    },
+    {
+      "text": "Since custom is the principal magistrate of man's life, let men by all means endeavour to obtain good customs.",
+      "by": "Francis Bacon"
+    },
+    {
+      "text": "A crowd is not company, and faces are but a gallery of pictures, and talk but a tinkling cymbal, where there is no love.",
+      "by": "Francis Bacon"
+    },
+    {
+      "text": "Be patient toward all that is unsolved in your heart and try to love the questions themselves.",
+      "by": "Rainer Maria Rilke"
+    },
+    {
+      "text": "Live the questions now. Perhaps you will then gradually, without noticing it, live along some distant day into the answer.",
+      "by": "Rainer Maria Rilke"
+    },
+    {
+      "text": "If your daily life seems poor, do not blame it; blame yourself, tell yourself that you are not poet enough to call forth its riches.",
+      "by": "Rainer Maria Rilke"
+    },
+    {
+      "text": "Let everything happen to you: beauty and terror. Just keep going. No feeling is final.",
+      "by": "Rainer Maria Rilke"
+    },
+    {
+      "text": "You must change your life.",
+      "by": "Rainer Maria Rilke"
+    },
+    {
+      "text": "What is necessary, after all, is only this: solitude, great inner solitude. Going-into-oneself and for hours meeting no one.",
+      "by": "Rainer Maria Rilke"
+    },
+    {
+      "text": "A book must be the axe for the frozen sea within us.",
+      "by": "Franz Kafka"
+    },
+    {
+      "text": "You do not need to leave your room. Remain sitting at your table and listen. Do not even listen, simply wait, be quiet, still and solitary.",
+      "by": "Franz Kafka"
+    },
+    {
+      "text": "All human errors are impatience, a premature breaking off of methodical procedure.",
+      "by": "Franz Kafka"
+    },
+    {
+      "text": "If the book we are reading doesn't wake us up with a blow on the head, what are we reading it for?",
+      "by": "Franz Kafka"
+    },
+    {
+      "text": "Absolutely unmixed attention is prayer.",
+      "by": "Simone Weil"
+    },
+    {
+      "text": "We do not obtain the most precious gifts by going in search of them but by waiting for them.",
+      "by": "Simone Weil"
+    },
+    {
+      "text": "To be rooted is perhaps the most important and least recognized need of the human soul.",
+      "by": "Simone Weil"
+    },
+    {
+      "text": "A life too full of excitement is an exhausting life.",
+      "by": "Bertrand Russell"
+    },
+    {
+      "text": "A generation that cannot endure boredom will be a generation of little men.",
+      "by": "Bertrand Russell"
+    },
+    {
+      "text": "A happy life must be to a great extent a quiet life, for it is only in an atmosphere of quiet that true joy can live.",
+      "by": "Bertrand Russell"
+    },
+    {
+      "text": "At least half the sins of mankind are caused by the fear of boredom.",
+      "by": "Bertrand Russell"
+    },
+    {
+      "text": "To be able to fill leisure intelligently is the last product of civilization.",
+      "by": "Bertrand Russell"
+    },
+    {
+      "text": "What we do with this hour, and that one, is what we are doing.",
+      "by": "Annie Dillard"
+    },
+    {
+      "text": "A schedule defends from chaos and whim. It is a net for catching days.",
+      "by": "Annie Dillard"
+    },
+    {
+      "text": "Spend the afternoon. You can't take it with you.",
+      "by": "Annie Dillard"
+    },
+    {
+      "text": "There is no shortage of good days. It is good lives that are hard to come by.",
+      "by": "Annie Dillard"
+    },
+    {
+      "text": "Attention is the beginning of devotion.",
+      "by": "Mary Oliver"
+    },
+    {
+      "text": "Instructions for living a life: Pay attention. Be astonished. Tell about it.",
+      "by": "Mary Oliver"
+    },
+    {
+      "text": "To pay attention, this is our endless and proper work.",
+      "by": "Mary Oliver"
+    },
+    {
+      "text": "I don't want to end up simply having visited this world.",
+      "by": "Mary Oliver"
+    },
+    {
+      "text": "I wasted time, and now doth time waste me.",
+      "by": "William Shakespeare"
+    },
+    {
+      "text": "What is a man, if his chief good and market of his time be but to sleep and feed? A beast, no more.",
+      "by": "William Shakespeare"
+    },
+    {
+      "text": "You have to live on this twenty-four hours of daily time. Out of it you have to spin health, pleasure, money, content, respect.",
+      "by": "Arnold Bennett"
+    },
+    {
+      "text": "Time is the inexplicable raw material of everything.",
+      "by": "Arnold Bennett"
+    },
+    {
+      "text": "The supply of time is truly a daily miracle, an affair genuinely astonishing when one examines it.",
+      "by": "Arnold Bennett"
+    },
+    {
+      "text": "Extreme busyness, whether at school or college, kirk or market, is a symptom of deficient vitality.",
+      "by": "Robert Louis Stevenson"
+    },
+    {
+      "text": "There is no duty we so much underrate as the duty of being happy.",
+      "by": "Robert Louis Stevenson"
+    },
+    {
+      "text": "We must cultivate our garden.",
+      "by": "Voltaire"
+    },
+    {
+      "text": "Work keeps at bay three great evils: boredom, vice, and need.",
+      "by": "Voltaire"
+    },
+    {
+      "text": "I loafe and invite my soul.",
+      "by": "Walt Whitman"
+    },
+    {
+      "text": "Forever is composed of Nows.",
+      "by": "Emily Dickinson"
+    },
+    {
+      "text": "Fall seven times, stand up eight.",
+      "by": "Japanese proverb"
+    },
+    {
+      "text": "The best time to plant a tree was twenty years ago. The second best time is now.",
+      "by": "Chinese proverb"
+    },
+    {
+      "text": "If you chase two hares, you will catch neither.",
+      "by": "Russian proverb"
+    },
+    {
+      "text": "Little by little, the bird builds its nest.",
+      "by": "French proverb"
+    },
+    {
+      "text": "He who goes slowly goes safely, and goes far.",
+      "by": "Italian proverb"
+    },
+    {
+      "text": "Haste makes waste.",
+      "by": "English proverb"
+    },
+    {
+      "text": "Rome wasn't built in a day.",
+      "by": "English proverb"
+    },
+    {
+      "text": "Even monkeys fall from trees.",
+      "by": "Japanese proverb"
+    },
+    {
+      "text": "Little by little fills the measure.",
+      "by": "Swahili proverb"
+    },
+    {
+      "text": "Slowly, slowly is the way to go.",
+      "by": "Swahili proverb"
+    },
+    {
+      "text": "Hurry, hurry has no blessing.",
+      "by": "Swahili proverb"
+    },
+    {
+      "text": "If you want to go fast, go alone. If you want to go far, go together.",
+      "by": "African proverb"
+    },
+    {
+      "text": "Smooth seas do not make skillful sailors.",
+      "by": "African proverb"
+    },
+    {
+      "text": "Time flies.",
+      "by": "Latin proverb"
+    },
+    {
+      "text": "Make haste slowly.",
+      "by": "Latin proverb"
+    },
+    {
+      "text": "Dripping water hollows out stone.",
+      "by": "Latin proverb"
+    },
+    {
+      "text": "Patience is the key to relief.",
+      "by": "Arabic proverb"
+    },
+    {
+      "text": "With time and patience, the mulberry leaf becomes silk.",
+      "by": "Chinese proverb"
+    },
+    {
+      "text": "When you drink water, remember its source.",
+      "by": "Chinese proverb"
+    },
+    {
+      "text": "Be not afraid of growing slowly; be afraid only of standing still.",
+      "by": "Chinese proverb"
+    },
+    {
+      "text": "The one who moves a mountain begins by carrying away small stones.",
+      "by": "Chinese proverb"
+    },
+    {
+      "text": "Dig the well before you are thirsty.",
+      "by": "Chinese proverb"
+    },
+    {
+      "text": "An inch of time is an inch of gold, but an inch of gold cannot buy an inch of time.",
+      "by": "Chinese proverb"
+    },
+    {
+      "text": "Even dust, when piled up, becomes a mountain.",
+      "by": "Japanese proverb"
+    },
+    {
+      "text": "Even a stone grows warm if you sit on it for three years.",
+      "by": "Japanese proverb"
+    },
+    {
+      "text": "If you are in a hurry, take the long way around.",
+      "by": "Japanese proverb"
+    },
+    {
+      "text": "One time, one meeting.",
+      "by": "Japanese proverb"
+    },
+    {
+      "text": "The early bird catches the worm.",
+      "by": "English proverb"
+    },
+    {
+      "text": "A watched pot never boils.",
+      "by": "English proverb"
+    },
+    {
+      "text": "You can have too much of a good thing.",
+      "by": "English proverb"
+    },
+    {
+      "text": "Nothing in excess.",
+      "by": "Ancient Greek proverb"
+    },
+    {
+      "text": "The grass is always greener on the other side of the fence.",
+      "by": "English proverb"
+    },
+    {
+      "text": "Make hay while the sun shines.",
+      "by": "English proverb"
+    },
+    {
+      "text": "Time and tide wait for no man.",
+      "by": "English proverb"
+    },
+    {
+      "text": "Don't put off until tomorrow what you can do today.",
+      "by": "English proverb"
+    },
+    {
+      "text": "Little by little, one goes far.",
+      "by": "Spanish proverb"
+    },
+    {
+      "text": "Tell me who you walk with, and I will tell you who you are.",
+      "by": "Spanish proverb"
+    },
+    {
+      "text": "Whoever grasps at too much holds on to little.",
+      "by": "Spanish proverb"
+    },
+    {
+      "text": "The morning hour has gold in its mouth.",
+      "by": "German proverb"
+    },
+    {
+      "text": "Practice makes the master.",
+      "by": "German proverb"
+    },
+    {
+      "text": "Every beginning is hard.",
+      "by": "German proverb"
+    },
+    {
+      "text": "In calm lies strength.",
+      "by": "German proverb"
+    },
+    {
+      "text": "Hasty speed is seldom good.",
+      "by": "Dutch proverb"
+    },
+    {
+      "text": "He who waits for something good does not wait in vain.",
+      "by": "Danish proverb"
+    },
+    {
+      "text": "Better to turn back halfway than to lose your way entirely.",
+      "by": "Danish proverb"
+    },
+    {
+      "text": "Just enough is best.",
+      "by": "Swedish proverb"
+    },
+    {
+      "text": "Good comes slowly.",
+      "by": "Finnish proverb"
+    },
+    {
+      "text": "There is no bad weather, only bad clothes.",
+      "by": "Norwegian proverb"
+    },
+    {
+      "text": "The slower you go, the further you get.",
+      "by": "Russian proverb"
+    },
+    {
+      "text": "There is a time for work and an hour for play.",
+      "by": "Russian proverb"
+    },
+    {
+      "text": "The morning is wiser than the evening.",
+      "by": "Russian proverb"
+    },
+    {
+      "text": "Everything comes in time to those who know how to wait.",
+      "by": "French proverb"
+    },
+    {
+      "text": "Time is a good storyteller.",
+      "by": "Irish proverb"
+    },
+    {
+      "text": "Health is better than wealth.",
+      "by": "Irish proverb"
+    },
+    {
+      "text": "People live in each other's shelter.",
+      "by": "Irish proverb"
+    },
+    {
+      "text": "Many littles make a lot.",
+      "by": "Scottish proverb"
+    },
+    {
+      "text": "The end of patience is salvation.",
+      "by": "Turkish proverb"
+    },
+    {
+      "text": "The devil meddles in hasty work.",
+      "by": "Turkish proverb"
+    },
+    {
+      "text": "Time is like a sword: if you do not cut it, it cuts you.",
+      "by": "Arabic proverb"
+    },
+    {
+      "text": "He who has health has hope, and he who has hope has everything.",
+      "by": "Arabic proverb"
+    },
+    {
+      "text": "Tomorrow is near for the one who waits for it.",
+      "by": "Arabic proverb"
+    },
+    {
+      "text": "Patience is bitter, but it bears sweet fruit.",
+      "by": "Persian proverb"
+    },
+    {
+      "text": "Drop by drop, a river is gathered.",
+      "by": "Persian proverb"
+    },
+    {
+      "text": "As the food, so the mind.",
+      "by": "Indian proverb"
+    },
+    {
+      "text": "Even Mount Kumgang is best seen after a meal.",
+      "by": "Korean proverb"
+    },
+    {
+      "text": "Starting is half the work.",
+      "by": "Korean proverb"
+    },
+    {
+      "text": "Tap even a stone bridge before you cross it.",
+      "by": "Korean proverb"
+    },
+    {
+      "text": "Grind an iron bar long enough and it becomes a needle.",
+      "by": "Vietnamese proverb"
+    },
+    {
+      "text": "Teachers open the door, but you must enter by yourself.",
+      "by": "Chinese proverb"
+    },
+    {
+      "text": "The palest ink is better than the best memory.",
+      "by": "Chinese proverb"
+    },
+    {
+      "text": "Hearing something a hundred times is not as good as seeing it once.",
+      "by": "Chinese proverb"
+    },
+    {
+      "text": "The frog in the well knows nothing of the great ocean.",
+      "by": "Japanese proverb"
+    },
+    {
+      "text": "Wait, and fair weather for sailing will come.",
+      "by": "Japanese proverb"
+    },
+    {
+      "text": "Persistence is power.",
+      "by": "Japanese proverb"
+    },
+    {
+      "text": "He who wants everything loses everything.",
+      "by": "Swahili proverb"
+    },
+    {
+      "text": "It is not wrong to go back for what you have forgotten.",
+      "by": "Akan proverb"
+    },
+    {
+      "text": "When spider webs unite, they can tie up a lion.",
+      "by": "Ethiopian proverb"
+    },
+    {
+      "text": "Slowly, slowly, the egg will walk.",
+      "by": "Ethiopian proverb"
+    },
+    {
+      "text": "A person is a person through other people.",
+      "by": "Zulu proverb"
+    },
+    {
+      "text": "However long the night, the dawn will break.",
+      "by": "African proverb"
+    },
+    {
+      "text": "Patience can cook a stone.",
+      "by": "African proverb"
+    },
+    {
+      "text": "Grain by grain, the hen fills her belly.",
+      "by": "Portuguese proverb"
+    },
+    {
+      "text": "Repetition is the mother of learning.",
+      "by": "Latin proverb"
+    },
+    {
+      "text": "While I breathe, I hope.",
+      "by": "Latin proverb"
+    },
+    {
+      "text": "No day without a line.",
+      "by": "Latin proverb"
+    },
+    {
+      "text": "Do what you are doing.",
+      "by": "Latin proverb"
+    },
+    {
+      "text": "It is solved by walking.",
+      "by": "Latin proverb"
+    },
+    {
+      "text": "A change is as good as a rest.",
+      "by": "English proverb"
+    },
+    {
+      "text": "Slow and steady wins the race.",
+      "by": "English proverb"
+    },
+    {
+      "text": "Enough is as good as a feast.",
+      "by": "English proverb"
+    },
+    {
+      "text": "Patience is a virtue.",
+      "by": "English proverb"
+    },
+    {
+      "text": "The longest way round is the shortest way home.",
+      "by": "English proverb"
+    },
+    {
+      "text": "There's no time like the present.",
+      "by": "English proverb"
+    },
+    {
+      "text": "Out of sight, out of mind.",
+      "by": "English proverb"
+    },
+    {
+      "text": "Be patient in one moment of anger, and you will escape a hundred days of sorrow.",
+      "by": "Chinese proverb"
+    },
+    {
+      "text": "It is better to light a candle than to curse the darkness.",
+      "by": "Chinese proverb"
+    },
+    {
+      "text": "Little by little, it becomes a hill.",
+      "by": "Indonesian proverb"
+    },
+    {
+      "text": "Without work, there are no cakes.",
+      "by": "Czech proverb"
+    },
+    {
+      "text": "The shrimp that falls asleep is carried away by the current.",
+      "by": "Mexican proverb"
+    },
+    {
+      "text": "The feed will still be there. Will this moment?",
+      "by": ""
+    },
+    {
+      "text": "Nothing happened in the last ten minutes that a glass of water can't help with.",
+      "by": ""
+    },
+    {
+      "text": "You've reached the end of the feed. It was always right here.",
+      "by": ""
+    },
+    {
+      "text": "Your thumb has done enough cardio for today.",
+      "by": ""
+    },
+    {
+      "text": "Look up. The ceiling has been waiting patiently.",
+      "by": ""
+    },
+    {
+      "text": "Boredom is a doorway. Stand in it a little longer before walking back out.",
+      "by": ""
+    },
+    {
+      "text": "Somewhere, a friend would love a text from you. Just one line.",
+      "by": ""
+    },
+    {
+      "text": "Drink some water. Your future self says thanks.",
+      "by": ""
+    },
+    {
+      "text": "Stand up and stretch. Your spine has been very polite about all this.",
+      "by": ""
+    },
+    {
+      "text": "Look out a window for one minute. The sky doesn't autoplay, but it is live.",
+      "by": ""
+    },
+    {
+      "text": "Read one page of something. Just one. See what happens.",
+      "by": ""
+    },
+    {
+      "text": "Their highlight reel versus your behind-the-scenes is not a fair fight.",
+      "by": ""
+    },
+    {
+      "text": "Everyone online is showing their best angle. You're allowed to have all of yours.",
+      "by": ""
+    },
+    {
+      "text": "You don't need to catch up. There is nothing to catch up on.",
+      "by": ""
+    },
+    {
+      "text": "The algorithm is great at choosing the next thing. You get to choose the real next thing.",
+      "by": ""
+    },
+    {
+      "text": "Infinite scroll, finite evening.",
+      "by": ""
+    },
+    {
+      "text": "Attention is the rent you pay for everything you care about. Spend it there.",
+      "by": ""
+    },
+    {
+      "text": "What were you about to do before you picked up the phone?",
+      "by": ""
+    },
+    {
+      "text": "A walk around the block counts. So does a lap of the kitchen.",
+      "by": ""
+    },
+    {
+      "text": "Five minutes of boredom is how good ideas find the door.",
+      "by": ""
+    },
+    {
+      "text": "Your life isn't content. It's the thing itself.",
+      "by": ""
+    },
+    {
+      "text": "No one ever looked back and wished for more Reels.",
+      "by": ""
+    },
+    {
+      "text": "Breathe in for four, out for six. Three times. That's it.",
+      "by": ""
+    },
+    {
+      "text": "You are allowed to miss things.",
+      "by": ""
+    },
+    {
+      "text": "The best part of your day might not be on a screen. Go check.",
+      "by": ""
+    },
+    {
+      "text": "Put the phone face down and notice one sound around you.",
+      "by": ""
+    },
+    {
+      "text": "Your eyes would love to look at something farther away than your hand.",
+      "by": ""
+    },
+    {
+      "text": "Twenty minutes went by. Were they the twenty you wanted?",
+      "by": ""
+    },
+    {
+      "text": "Not a scolding. Just a check-in. How are you, actually?",
+      "by": ""
+    },
+    {
+      "text": "Close your eyes for ten seconds. Welcome back.",
+      "by": ""
+    },
+    {
+      "text": "Tidy one small thing. A drawer, a desk, a single mug.",
+      "by": ""
+    },
+    {
+      "text": "The world outside has excellent resolution.",
+      "by": ""
+    },
+    {
+      "text": "One real conversation beats a hundred likes.",
+      "by": ""
+    },
+    {
+      "text": "You don't owe the feed your evening.",
+      "by": ""
+    },
+    {
+      "text": "Unclench your jaw. Drop your shoulders. There you go.",
+      "by": ""
+    },
+    {
+      "text": "Your attention is valuable. That's why so many apps want it.",
+      "by": ""
+    },
+    {
+      "text": "Some of the best moments are completely unpostable.",
+      "by": ""
+    },
+    {
+      "text": "Notice what you were feeling right before you reached for the phone.",
+      "by": ""
+    },
+    {
+      "text": "Hungry, tired, lonely or bored? Each one has a better fix than scrolling.",
+      "by": ""
+    },
+    {
+      "text": "A break from Reels isn't a punishment. It's recess.",
+      "by": ""
+    },
+    {
+      "text": "You can come back later. Later is a real time.",
+      "by": ""
+    },
+    {
+      "text": "Make a cup of tea and watch the kettle. It's more suspenseful than you'd think.",
+      "by": ""
+    },
+    {
+      "text": "Write down one thing you want to do today. Then maybe do it.",
+      "by": ""
+    },
+    {
+      "text": "Call someone whose voice you miss.",
+      "by": ""
+    },
+    {
+      "text": "Other people's lives are edited. Yours is happening in real time.",
+      "by": ""
+    },
+    {
+      "text": "You're not behind. You're just offline for a minute.",
+      "by": ""
+    },
+    {
+      "text": "The feed is a river. You don't have to drink all of it.",
+      "by": ""
+    },
+    {
+      "text": "Step outside and find three things that are green.",
+      "by": ""
+    },
+    {
+      "text": "Your phone is charged. How about you?",
+      "by": ""
+    },
+    {
+      "text": "Scrolling isn't rest. Rest is rest.",
+      "by": ""
+    },
+    {
+      "text": "Put on a song you love and do nothing else while it plays.",
+      "by": ""
+    },
+    {
+      "text": "Swap one Reel for one push-up. Or one sip of water. Your call.",
+      "by": ""
+    },
+    {
+      "text": "This blank screen isn't empty. It's room.",
+      "by": ""
+    },
+    {
+      "text": "Let your mind wander. It knows some good places.",
+      "by": ""
+    },
+    {
+      "text": "Nothing to see here. Which is kind of the point.",
+      "by": ""
+    },
+    {
+      "text": "Hold on to the quiet a moment longer.",
+      "by": ""
+    },
+    {
+      "text": "Text a friend \"thought of you.\" That's the whole message.",
+      "by": ""
+    },
+    {
+      "text": "If you're scrolling to avoid something, try two minutes of it instead.",
+      "by": ""
+    },
+    {
+      "text": "What would make the next hour feel well spent?",
+      "by": ""
+    },
+    {
+      "text": "The best Reel of the day might be the one you skipped.",
+      "by": ""
+    },
+    {
+      "text": "Water your plants. Or yourself. Ideally both.",
+      "by": ""
+    },
+    {
+      "text": "Feel your feet on the floor. You're here.",
+      "by": ""
+    },
+    {
+      "text": "Your brain isn't a bucket to be filled. Let it breathe.",
+      "by": ""
+    },
+    {
+      "text": "The urge to scroll usually passes in a minute or two. Ride the wave.",
+      "by": ""
+    },
+    {
+      "text": "Pick up the book that has been on your nightstand all month.",
+      "by": ""
+    },
+    {
+      "text": "Fifteen seconds at a time adds up to hours. So does one page at a time.",
+      "by": ""
+    },
+    {
+      "text": "You are more interesting than your feed.",
+      "by": ""
+    },
+    {
+      "text": "You don't have to keep up with everyone. Just keep up with you.",
+      "by": ""
+    },
+    {
+      "text": "Wave at someone. A neighbor, a pet, a houseplant.",
+      "by": ""
+    },
+    {
+      "text": "Your life plays at full speed, no buffering.",
+      "by": ""
+    },
+    {
+      "text": "Go to bed a little earlier tonight. The internet will cope.",
+      "by": ""
+    },
+    {
+      "text": "Doing nothing is a skill. You're practicing it right now.",
+      "by": ""
+    },
+    {
+      "text": "Look at a photo you took, not one someone posted.",
+      "by": ""
+    },
+    {
+      "text": "It's okay to take a break from wanting more.",
+      "by": ""
+    },
+    {
+      "text": "Write down three things you're glad about. Small ones count.",
+      "by": ""
+    },
+    {
+      "text": "Every time you put the phone down, it gets a little easier.",
+      "by": ""
+    },
+    {
+      "text": "Let today be a little slower than the feed.",
+      "by": ""
+    },
+    {
+      "text": "The people you love aren't in the algorithm. Reach out directly.",
+      "by": ""
+    },
+    {
+      "text": "Your attention is a garden. Plant something on purpose.",
+      "by": ""
+    },
+    {
+      "text": "You opened this on autopilot. That's fine. Now you're the pilot.",
+      "by": ""
+    },
+    {
+      "text": "Sit by a window and watch the light change. It's a slow show, and a good one.",
+      "by": ""
+    },
+    {
+      "text": "Envy is just information. Notice what you want, then do one tiny bit of it.",
+      "by": ""
+    },
+    {
+      "text": "Stretch your arms overhead like you just woke from a long nap.",
+      "by": ""
+    },
+    {
+      "text": "Not every quiet moment needs to be filled.",
+      "by": ""
+    },
+    {
+      "text": "Short videos, long day. Give yourself something longer.",
+      "by": ""
+    },
+    {
+      "text": "Make something, even something small. A doodle counts.",
+      "by": ""
+    },
+    {
+      "text": "You've scrolled past a lot today. Pause on something real.",
+      "by": ""
+    },
+    {
+      "text": "Your hands are free. Cook, write, knit, or hold someone's hand.",
+      "by": ""
+    },
+    {
+      "text": "Quick body check: thirsty? Tired? In need of a walk?",
+      "by": ""
+    },
+    {
+      "text": "Ten minutes of sunlight beats ten minutes of other people's sunsets.",
+      "by": ""
+    },
+    {
+      "text": "Life isn't a highlight reel. The ordinary parts are where you live.",
+      "by": ""
+    },
+    {
+      "text": "Choose one thing and give it your full attention for five minutes.",
+      "by": ""
+    },
+    {
+      "text": "The feed never ends. You get to.",
+      "by": ""
+    },
+    {
+      "text": "Plan something to look forward to this week.",
+      "by": ""
+    },
+    {
+      "text": "Not the end of the world. Just the end of the feed.",
+      "by": ""
+    },
+    {
+      "text": "Your feet are here. Let the rest of you join them.",
+      "by": ""
+    },
+    {
+      "text": "There's a whole day out there with no algorithm in it.",
+      "by": ""
+    },
+    {
+      "text": "You stopped. That was the hard part.",
+      "by": ""
+    },
+    {
+      "text": "Be a little kinder to yourself than the comments section would be.",
+      "by": ""
+    },
+    {
+      "text": "A slow morning beats a fast feed.",
       "by": ""
     }
   ],
