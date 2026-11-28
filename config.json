@@ -1,5 +1,5 @@
 {
-  "configVersion": 7,
+  "configVersion": 8,
   "script": "unscroll.js",
   "reelsUnlockMinutes": 10,
   "reelsUnlockDelaySeconds": 10,
@@ -148,7 +148,7 @@
   "latestApk": {
     "versionCode": 6,
     "versionName": "0.6",
-    "url": "https://github.com/xmlnase/unscroll-updates/releases/latest/download/Unscroll.apk",
+    "url": "https://github.com/xmlnase/unscroll-updates/releases/download/v0.6/Unscroll.apk",
     "notes": "A break now opens the home feed as well as Reels (Explore stays blocked), and the menu calls it a break."
   }
 }
