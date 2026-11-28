@@ -1,5 +1,5 @@
 {
-  "configVersion": 6,
+  "configVersion": 7,
   "script": "unscroll.js",
   "reelsUnlockMinutes": 10,
   "reelsUnlockDelaySeconds": 10,
@@ -146,9 +146,9 @@
     }
   ],
   "latestApk": {
-    "versionCode": 5,
-    "versionName": "0.5",
+    "versionCode": 6,
+    "versionName": "0.6",
     "url": "https://github.com/xmlnase/unscroll-updates/releases/latest/download/Unscroll.apk",
-    "notes": "Weekly summary: ⋯ → This week shows time spent compared with last week, a day-by-day chart, Reels-free days and your best streak. On the first open of each week you get a recap of the week before."
+    "notes": "A break now opens the home feed as well as Reels (Explore stays blocked), and the menu calls it a break."
   }
 }
