@@ -10,6 +10,9 @@
  * posts Instagram loads later are hidden the instant they're added; no
  * per-element work is needed.
  *
+ * During a timed break (reels: "FULL") the home feed and Reels are both shown;
+ * Explore stays blocked.
+ *
  * The app sets window.__unscrollCfg = { reels: "OFF"|"SHARED"|"FULL",
  * rules: [...config.json rules...], quotes: [...] } just before this script, so the address
  * table is shared with the Kotlin side. The Kotlin side does the redirects;
@@ -90,7 +93,7 @@
 
   function page(p) {
     switch (kind(p)) {
-      case 'HOME': return 'home';
+      case 'HOME': return REELS === 'FULL' ? 'home-open' : 'home'; /* a break shows the feed too */
       case 'SEARCH': return 'search';
       case 'EXPLORE': return 'blocked';
       case 'REELS_FEED': return REELS === 'FULL' ? 'other' : 'blocked';
