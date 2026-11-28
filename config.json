@@ -1,5 +1,5 @@
 {
-  "configVersion": 13,
+  "configVersion": 14,
   "script": "unscroll.js",
   "reelsUnlockMinutes": 10,
   "reelsUnlockDelaySeconds": 10,

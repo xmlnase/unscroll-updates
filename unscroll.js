@@ -126,10 +126,27 @@
     var a = mediaKey(lastPath), b = mediaKey(p);
     return !!a && !!b && a !== b;
   }
-  /* Watching one post or reel (not stories, chats or feeds)? Only then does the lock apply. */
+  /*
+   * Watching one post or reel? On a phone a reel from a chat opens in a full-screen
+   * viewer that keeps the chat's address, so a big reel-shaped video on screen counts
+   * too. Stories keep their own swipes.
+   */
   function onOneItem() {
-    return REELS !== 'FULL' && !!mediaKey(location.pathname) && !/^\/stories\//i.test(location.pathname);
+    if (REELS === 'FULL' || /^\/stories\//i.test(location.pathname)) return false;
+    return !!mediaKey(location.pathname) || !!viewerVideo();
   }
+  /* The reel filling the screen in a viewer (55%+ of its height, 70%+ of its width), or null. */
+  function viewerVideo() {
+    var vids = document.getElementsByTagName('video');
+    for (var i = 0; i < vids.length; i++) {
+      var r = vids[i].getBoundingClientRect();
+      if (r.height >= (window.innerHeight || 800) * 0.55 && r.height >= r.width * 1.3 &&
+          r.width >= (window.innerWidth || 400) * 0.7 &&
+          r.bottom > 0 && r.top < (window.innerHeight || 800)) return vids[i];
+    }
+    return null;
+  }
+  function srcOf(v) { return v.currentSrc || v.src || v.poster || ''; }
   /* A reel-shaped video: portrait 3:2 or taller (not a 4:5 post video) and reasonably big. */
   function isReel(v) {
     var r = v.getBoundingClientRect();
@@ -184,7 +201,7 @@
   }
   function unblockIfLeft() {
     /* Leaving the post/reel (back to the chat, another tab) takes the screen away. */
-    if (!blocked || mediaKey(location.pathname)) return;
+    if (!blocked || mediaKey(location.pathname) || viewerVideo()) return;
     blocked = false;
     watch = null;
     var el = document.getElementById('unscroll-stop');
@@ -212,21 +229,62 @@
   }
 
   /* The reel sliding away without a swipe we saw (or after one). */
-  var watch = null; /* { key, video, top } for the reel on screen */
+  var watch = null; /* { key, video, top, src } for the reel on screen */
+  function firstReel() {
+    var v = viewerVideo();
+    if (v) return v;
+    var vids = document.getElementsByTagName('video');
+    for (var i = 0; i < vids.length; i++) if (isReel(vids[i])) return vids[i];
+    return null;
+  }
   function checkReelMoved() {
     if (blocked || !onOneItem()) { if (!onOneItem()) watch = null; return; }
-    var key = mediaKey(location.pathname);
+    var key = mediaKey(location.pathname) || 'viewer';
     if (!watch || watch.key !== key) {
-      var vids = document.getElementsByTagName('video');
-      for (var i = 0; i < vids.length; i++) {
-        if (isReel(vids[i])) { watch = { key: key, video: vids[i], top: vids[i].getBoundingClientRect().top }; return; }
-      }
+      var f = firstReel();
+      if (f) watch = { key: key, video: f, top: f.getBoundingClientRect().top, src: srcOf(f) };
       return;
     }
     var v = watch.video;
-    if (!v.isConnected) { watch = null; return; }
+    if (!v.isConnected) {
+      /* The reel was swapped out: a different one in its place means you moved on. */
+      var n = firstReel();
+      if (n && watch.src && srcOf(n) && srcOf(n) !== watch.src) block();
+      else if (n) watch.video = n;
+      return;
+    }
+    if (!watch.src) watch.src = srcOf(v);
     var r = v.getBoundingClientRect();
     if (Math.abs(r.top - watch.top) > r.height / 3) block();
+  }
+
+  /*
+   * A reel viewer sizes its box from the screen's height (9:16). Above Unscroll's own
+   * bottom bar that box is narrower than the screen, while Instagram still places the
+   * like/comment/share buttons as if it were full width, so they get cut off on the
+   * right. When that happens, widen the box to the screen.
+   */
+  function fixCroppedReel() {
+    var vw = window.innerWidth || 400;
+    var v = viewerVideo();
+    if (!v) return;
+    var r = v.getBoundingClientRect();
+    if (r.width >= vw - 8) return;
+    var box = v;
+    while (box.parentElement && box.parentElement !== document.body &&
+           Math.abs(box.parentElement.getBoundingClientRect().width - r.width) < 3) box = box.parentElement;
+    var br = box.getBoundingClientRect();
+    var all = box.getElementsByTagName('*'), cut = false;
+    for (var i = 0; i < all.length && !cut; i++) {
+      var q = all[i].getBoundingClientRect();
+      if (q.width > 0 && q.right > br.right + 2) cut = true;
+    }
+    if (!cut) return;
+    for (var n = v; n; n = n === box ? null : n.parentElement) {
+      n.style.setProperty('width', n === box ? vw - br.left + 'px' : '100%', 'important');
+      n.style.setProperty('max-width', 'none', 'important');
+    }
+    v.style.setProperty('object-fit', 'cover', 'important');
   }
 
   if (REELS !== 'FULL') {
@@ -271,6 +329,7 @@
     unblockIfLeft();
     if (blocked) pauseAll(); // nothing plays behind the screen
     else checkReelMoved();
+    fixCroppedReel();
     if (root.getAttribute('data-unscroll-page') !== p) {
       root.setAttribute('data-unscroll-page', p);
       if (p === 'home') showQuote();
