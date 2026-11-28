@@ -1,5 +1,5 @@
 {
-  "configVersion": 10,
+  "configVersion": 11,
   "script": "unscroll.js",
   "reelsUnlockMinutes": 10,
   "reelsUnlockDelaySeconds": 10,
@@ -23,7 +23,7 @@
       "page": "REELS_FEED"
     },
     {
-      "match": "^/reel/.+",
+      "match": "^/([^/]+/)?reel/[^/]+",
       "page": "SINGLE_REEL"
     },
     {

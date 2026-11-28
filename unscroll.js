@@ -30,7 +30,7 @@
     { match: '^/explore/search(/.*)?$', page: 'SEARCH' },
     { match: '^/explore(/.*)?$', page: 'EXPLORE' },
     { match: '^/reels(/.*)?$', page: 'REELS_FEED' },
-    { match: '^/reel/.+', page: 'SINGLE_REEL' },
+    { match: '^/([^/]+/)?reel/[^/]+', page: 'SINGLE_REEL' },
     { match: '^/[^/]+/reels/?$', page: 'PROFILE_REELS' }
   ]).forEach(function (r) {
     try { RULES.push([new RegExp(r.match), r.page]); } catch (e) {}
@@ -97,7 +97,7 @@
       case 'SEARCH': return 'search';
       case 'EXPLORE': return 'blocked';
       case 'REELS_FEED': return REELS === 'FULL' ? 'other' : 'blocked';
-      case 'SINGLE_REEL': return REELS === 'OFF' ? 'blocked' : REELS === 'SHARED' ? 'reel-one' : 'other';
+      case 'SINGLE_REEL':
       case 'PROFILE_REELS': return REELS === 'OFF' ? 'blocked' : 'other';
       default: return 'other';
     }
@@ -105,44 +105,93 @@
 
   /*
    * "Only reels sent to me": one reel plays, but you can't swipe on to the next.
-   * Two locks, because Instagram doesn't always tell the app when the reel changes:
-   *  1. On a single reel, swipes and wheel scrolls are swallowed (dialogs such as
-   *     comments still scroll).
-   *  2. If the address still moves from one reel to a different one, the page is
-   *     hidden and we step back to the reel you were sent.
+   * Instagram opens a reel from a DM in different ways (its own /reel/ page, a pop-up
+   * over the chat, an in-place viewer), so the lock doesn't rely on the address:
+   *  1. A swipe that starts on a big video (taller than 65% of the screen, i.e. a
+   *     reel, not a 4:5 post video) is swallowed: no scrolling, no swiping. Taps
+   *     still work (pause, like, sound). Stories keep their own swipes.
+   *  2. A scroll box holding that video is pinned where it was, in case a swipe
+   *     gets through some other way.
+   *  3. If the address moves from one reel to a different one, the page is hidden
+   *     and we step back to the reel you were sent.
    */
   var lastPath = null;
-  function samePath(a, b) {
-    return String(a).toLowerCase().replace(/\/+$/, '') === String(b).toLowerCase().replace(/\/+$/, '');
+  /* Same reel? Compare IDs, so /reel/ID and /name/reel/ID count as one. */
+  function reelKey(p) {
+    var m = /\/reel\/([^\/?#]+)/i.exec(p);
+    return m ? m[1].toLowerCase() : String(p).toLowerCase().replace(/\/+$/, '');
   }
+  function samePath(a, b) { return reelKey(a) === reelKey(b); }
   function swipedToAnotherReel(p) {
     return REELS === 'SHARED' && lastPath !== null &&
       kind(p) === 'SINGLE_REEL' && kind(lastPath) === 'SINGLE_REEL' && !samePath(p, lastPath);
   }
-  function onOneReel() {
-    var r = document.documentElement;
-    return !!r && r.getAttribute('data-unscroll-page') === 'reel-one';
+
+  var gesture = null; /* { x, y, locked, boxes: [[el, top, left]] } while a finger is down */
+  function lockable() {
+    return REELS !== 'FULL' && !/^\/stories\//i.test(location.pathname);
   }
-  function swallow(e) {
-    if (!onOneReel()) return;
-    var t = e.target;
-    if (t && t.closest && t.closest('[role="dialog"], textarea, input')) return;
+  function bigVideoAt(x, y) {
+    var vh = window.innerHeight || 800;
+    var vids = document.getElementsByTagName('video');
+    for (var i = 0; i < vids.length; i++) {
+      var r = vids[i].getBoundingClientRect();
+      if (r.height >= vh * 0.65 && x >= r.left && x <= r.right && y >= r.top && y <= r.bottom) return vids[i];
+    }
+    return null;
+  }
+  function scrollBoxes(el) {
+    var out = [];
+    for (var n = el && el.parentElement; n; n = n.parentElement) {
+      if (n.scrollHeight > n.clientHeight + 20 || n.scrollWidth > n.clientWidth + 20) out.push([n, n.scrollTop, n.scrollLeft]);
+    }
+    return out;
+  }
+  function point(e) {
+    var t = (e.touches && e.touches[0]) || e;
+    return { x: t.clientX, y: t.clientY };
+  }
+  function onStart(e) {
+    gesture = null;
+    if (!lockable()) return;
+    var p = point(e);
+    var v = bigVideoAt(p.x, p.y);
+    if (v) gesture = { x: p.x, y: p.y, boxes: scrollBoxes(v) };
+  }
+  function onMove(e) {
+    if (!gesture) return;
     if (e.cancelable) e.preventDefault();
-    e.stopPropagation();
+    e.stopImmediatePropagation(); /* Instagram's own swipe code never hears it */
   }
-  if (REELS === 'SHARED') {
-    ['touchmove', 'wheel'].forEach(function (type) {
-      window.addEventListener(type, swallow, { capture: true, passive: false });
+  function onEnd() {
+    var g = gesture;
+    if (!g) return;
+    setTimeout(function () { gesture = null; }, 600); /* let momentum settle, then let go */
+    pin(g);
+  }
+  function pin(g) {
+    for (var i = 0; i < g.boxes.length; i++) {
+      var b = g.boxes[i];
+      if (b[0].scrollTop !== b[1]) b[0].scrollTop = b[1];
+      if (b[0].scrollLeft !== b[2]) b[0].scrollLeft = b[2];
+    }
+  }
+  if (REELS !== 'FULL') {
+    var opt = { capture: true, passive: false };
+    window.addEventListener('touchstart', onStart, opt);
+    window.addEventListener('pointerdown', function (e) { if (!gesture) onStart(e); }, opt);
+    ['touchmove', 'pointermove', 'wheel'].forEach(function (type) {
+      window.addEventListener(type, function (e) {
+        if (type === 'wheel' && lockable() && bigVideoAt(e.clientX, e.clientY)) {
+          e.preventDefault(); e.stopImmediatePropagation(); return;
+        }
+        onMove(e);
+      }, opt);
     });
-    window.addEventListener('keydown', function (e) {
-      if (/^(ArrowUp|ArrowDown|PageUp|PageDown| |Spacebar)$/.test(e.key)) swallow(e);
-    }, true);
-    css.push(
-      'html[data-unscroll-page="reel-one"], html[data-unscroll-page="reel-one"] body {' +
-      ' overflow: hidden !important; overscroll-behavior: none !important; }',
-      'html[data-unscroll-page="reel-one"] main * { scroll-snap-type: none !important; overscroll-behavior: none !important; }'
-    );
-    CSS = css.join('\n');
+    ['touchend', 'touchcancel', 'pointerup', 'pointercancel'].forEach(function (type) {
+      window.addEventListener(type, onEnd, true);
+    });
+    window.addEventListener('scroll', function () { if (gesture) pin(gesture); }, true);
   }
   var backTimer = null;
 
