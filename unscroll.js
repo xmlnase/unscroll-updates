@@ -259,32 +259,27 @@
   }
 
   /*
-   * A reel viewer sizes its box from the screen's height (9:16). Above Unscroll's own
-   * bottom bar that box is narrower than the screen, while Instagram still places the
-   * like/comment/share buttons as if it were full width, so they get cut off on the
-   * right. When that happens, widen the box to the screen.
+   * A reel viewer sizes each reel's box from the screen height (90vh x 9/16). Above
+   * Unscroll's own bottom bar that box is narrower than the screen, while the video and
+   * the like/comment/share buttons are laid out full width, so their right side is cut
+   * off. Any box between a full-width reel and its scroll list that is narrower than the
+   * reel is widened to match.
    */
   function fixCroppedReel() {
     var vw = window.innerWidth || 400;
-    var v = viewerVideo();
-    if (!v) return;
-    var r = v.getBoundingClientRect();
-    if (r.width >= vw - 8) return;
-    var box = v;
-    while (box.parentElement && box.parentElement !== document.body &&
-           Math.abs(box.parentElement.getBoundingClientRect().width - r.width) < 3) box = box.parentElement;
-    var br = box.getBoundingClientRect();
-    var all = box.getElementsByTagName('*'), cut = false;
-    for (var i = 0; i < all.length && !cut; i++) {
-      var q = all[i].getBoundingClientRect();
-      if (q.width > 0 && q.right > br.right + 2) cut = true;
+    var vids = document.getElementsByTagName('video');
+    for (var i = 0; i < vids.length; i++) {
+      var v = vids[i], r = v.getBoundingClientRect();
+      if (r.width < vw * 0.7 || r.height < r.width * 1.3) continue;
+      for (var n = v.parentElement; n && n !== document.body; n = n.parentElement) {
+        var b = n.getBoundingClientRect();
+        if (Math.abs(b.height - r.height) > 4) break;
+        if (b.width > 0 && b.width < r.width - 2) {
+          n.style.setProperty('width', '100%', 'important');
+          n.style.setProperty('max-width', 'none', 'important');
+        }
+      }
     }
-    if (!cut) return;
-    for (var n = v; n; n = n === box ? null : n.parentElement) {
-      n.style.setProperty('width', n === box ? vw - br.left + 'px' : '100%', 'important');
-      n.style.setProperty('max-width', 'none', 'important');
-    }
-    v.style.setProperty('object-fit', 'cover', 'important');
   }
 
   if (REELS !== 'FULL') {
