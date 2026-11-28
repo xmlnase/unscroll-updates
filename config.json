@@ -1,23 +1,154 @@
 {
-  "configVersion": 2,
+  "configVersion": 3,
   "script": "unscroll.js",
-
   "reelsUnlockMinutes": 10,
   "reelsUnlockDelaySeconds": 10,
-
+  "reelsUnlocksPerDay": 3,
+  "nudgeEveryMinutes": 20,
   "rules": [
-    { "match": "^/$",                     "page": "HOME" },
-    { "match": "^/explore/search(/.*)?$", "page": "SEARCH" },
-    { "match": "^/explore(/.*)?$",        "page": "EXPLORE" },
-    { "match": "^/reels(/.*)?$",          "page": "REELS_FEED" },
-    { "match": "^/reel/.+",               "page": "SINGLE_REEL" },
-    { "match": "^/[^/]+/reels/?$",        "page": "PROFILE_REELS" }
+    {
+      "match": "^/$",
+      "page": "HOME"
+    },
+    {
+      "match": "^/explore/search(/.*)?$",
+      "page": "SEARCH"
+    },
+    {
+      "match": "^/explore(/.*)?$",
+      "page": "EXPLORE"
+    },
+    {
+      "match": "^/reels(/.*)?$",
+      "page": "REELS_FEED"
+    },
+    {
+      "match": "^/reel/.+",
+      "page": "SINGLE_REEL"
+    },
+    {
+      "match": "^/[^/]+/reels/?$",
+      "page": "PROFILE_REELS"
+    }
   ],
-
+  "quotes": [
+    {
+      "text": "Damlaya damlaya göl olur.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Vakit nakittir.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Bugünün işini yarına bırakma.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Az olsun, öz olsun.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "İşleyen demir ışıldar.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Sabırla koruk helva olur.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Söz gümüşse sükût altındır.",
+      "by": "Atasözü"
+    },
+    {
+      "text": "Hayatta en hakiki mürşit ilimdir.",
+      "by": "Mustafa Kemal Atatürk"
+    },
+    {
+      "text": "Okunacak en büyük kitap insandır.",
+      "by": "Hacı Bektaş Veli"
+    },
+    {
+      "text": "En güzel günlerimiz: henüz yaşamadıklarımız.",
+      "by": "Nazım Hikmet"
+    },
+    {
+      "text": "Hayat kısa değil; biz onun çoğunu boşa harcıyoruz.",
+      "by": "Seneca"
+    },
+    {
+      "text": "It is not that we have a short time to live, but that we waste a lot of it.",
+      "by": "Seneca"
+    },
+    {
+      "text": "Nothing is ours, except time.",
+      "by": "Seneca"
+    },
+    {
+      "text": "Very little is needed to make a happy life.",
+      "by": "Marcus Aurelius"
+    },
+    {
+      "text": "All of humanity's problems stem from man's inability to sit quietly in a room alone.",
+      "by": "Blaise Pascal"
+    },
+    {
+      "text": "The price of anything is the amount of life you exchange for it.",
+      "by": "Henry David Thoreau"
+    },
+    {
+      "text": "How we spend our days is, of course, how we spend our lives.",
+      "by": "Annie Dillard"
+    },
+    {
+      "text": "Tell me, what is it you plan to do with your one wild and precious life?",
+      "by": "Mary Oliver"
+    },
+    {
+      "text": "A journey of a thousand miles begins with a single step.",
+      "by": "Lao Tzu"
+    },
+    {
+      "text": "The art of being wise is the art of knowing what to overlook.",
+      "by": "William James"
+    },
+    {
+      "text": "First say to yourself what you would be; and then do what you have to do.",
+      "by": "Epictetus"
+    },
+    {
+      "text": "Lost time is never found again.",
+      "by": "Benjamin Franklin"
+    },
+    {
+      "text": "Attention is the rarest and purest form of generosity.",
+      "by": "Simone Weil"
+    },
+    {
+      "text": "Telefonu bırak, bir bardak su iç.",
+      "by": ""
+    },
+    {
+      "text": "Gözlerini 20 saniye uzaklara dinlendir.",
+      "by": ""
+    },
+    {
+      "text": "Bu dakikayı yarın hatırlayacak mısın?",
+      "by": ""
+    },
+    {
+      "text": "Bir pencere aç, derin bir nefes al.",
+      "by": ""
+    },
+    {
+      "text": "Birine yaz, sonra çık. İşin bitti.",
+      "by": ""
+    }
+  ],
   "latestApk": {
-    "versionCode": 2,
-    "versionName": "0.2",
+    "versionCode": 3,
+    "versionName": "0.3",
     "url": "https://github.com/xmlnase/unscroll-updates/releases/latest/download/Unscroll.apk",
-    "notes": ""
+    "notes": "Quotes and gentle reminders, today's stats and your Reels-free streak, a daily limit on Reels breaks, and Reload page in the ⋯ menu."
   }
 }

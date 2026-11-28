@@ -11,7 +11,7 @@
  * per-element work is needed.
  *
  * The app sets window.__unscrollCfg = { reels: "OFF"|"SHARED"|"FULL",
- * rules: [...config.json rules...] } just before this script, so the address
+ * rules: [...config.json rules...], quotes: [...] } just before this script, so the address
  * table is shared with the Kotlin side. The Kotlin side does the redirects;
  * this file only hides things.
  */
@@ -56,6 +56,30 @@
   if (REELS !== 'FULL') css.unshift('a[href="/reels/"], a[href^="/reels/"] { display: none !important; }');
   var CSS = css.join('\n');
 
+  /* Home: a quote where the feed used to be, a new one each time you come back. */
+  var QUOTES = (cfg.quotes || []).filter(function (q) { return q && q.text; });
+  function cssString(s) {
+    return '"' + String(s).replace(/\\/g, '\\\\').replace(/"/g, '\\"').replace(/\n/g, '\\A ') + '"';
+  }
+  function showQuote() {
+    if (!QUOTES.length) return;
+    var q = QUOTES[Math.floor(Math.random() * QUOTES.length)];
+    var text = (q.by ? '\u201C' + q.text + '\u201D\n\u2014 ' + q.by : q.text) +
+      '\n\n\nFeed hidden. Tap a story above, or use Search and Messages below.';
+    var el = document.getElementById('unscroll-quote');
+    if (!el) {
+      var parent = document.head || document.documentElement;
+      if (!parent) return;
+      el = document.createElement('style');
+      el.id = 'unscroll-quote';
+      parent.appendChild(el);
+    }
+    el.textContent =
+      'html[data-unscroll-page="home"] main:has(article)::after {' +
+      ' content: ' + cssString(text) + ' !important; white-space: pre-line;' +
+      ' padding: 64px 32px !important; font: italic 18px/1.5 Georgia, serif !important; color: #a8a8b0 !important; }';
+  }
+
   function kind(p) {
     p = (p || '/').toLowerCase();
     for (var i = 0; i < RULES.length; i++) if (RULES[i][0].test(p)) return RULES[i][1];
@@ -88,7 +112,12 @@
     var root = document.documentElement;
     if (!root) return;
     var p = page(location.pathname);
-    if (root.getAttribute('data-unscroll-page') !== p) root.setAttribute('data-unscroll-page', p);
+    if (root.getAttribute('data-unscroll-page') !== p) {
+      root.setAttribute('data-unscroll-page', p);
+      if (p === 'home') showQuote();
+    } else if (p === 'home' && !document.getElementById('unscroll-quote')) {
+      showQuote(); // Instagram rebuilt <head>
+    }
     ensureStyle();
   }
 
