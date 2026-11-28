@@ -97,11 +97,54 @@
       case 'SEARCH': return 'search';
       case 'EXPLORE': return 'blocked';
       case 'REELS_FEED': return REELS === 'FULL' ? 'other' : 'blocked';
-      case 'SINGLE_REEL':
+      case 'SINGLE_REEL': return REELS === 'OFF' ? 'blocked' : REELS === 'SHARED' ? 'reel-one' : 'other';
       case 'PROFILE_REELS': return REELS === 'OFF' ? 'blocked' : 'other';
       default: return 'other';
     }
   }
+
+  /*
+   * "Only reels sent to me": one reel plays, but you can't swipe on to the next.
+   * Two locks, because Instagram doesn't always tell the app when the reel changes:
+   *  1. On a single reel, swipes and wheel scrolls are swallowed (dialogs such as
+   *     comments still scroll).
+   *  2. If the address still moves from one reel to a different one, the page is
+   *     hidden and we step back to the reel you were sent.
+   */
+  var lastPath = null;
+  function samePath(a, b) {
+    return String(a).toLowerCase().replace(/\/+$/, '') === String(b).toLowerCase().replace(/\/+$/, '');
+  }
+  function swipedToAnotherReel(p) {
+    return REELS === 'SHARED' && lastPath !== null &&
+      kind(p) === 'SINGLE_REEL' && kind(lastPath) === 'SINGLE_REEL' && !samePath(p, lastPath);
+  }
+  function onOneReel() {
+    var r = document.documentElement;
+    return !!r && r.getAttribute('data-unscroll-page') === 'reel-one';
+  }
+  function swallow(e) {
+    if (!onOneReel()) return;
+    var t = e.target;
+    if (t && t.closest && t.closest('[role="dialog"], textarea, input')) return;
+    if (e.cancelable) e.preventDefault();
+    e.stopPropagation();
+  }
+  if (REELS === 'SHARED') {
+    ['touchmove', 'wheel'].forEach(function (type) {
+      window.addEventListener(type, swallow, { capture: true, passive: false });
+    });
+    window.addEventListener('keydown', function (e) {
+      if (/^(ArrowUp|ArrowDown|PageUp|PageDown| |Spacebar)$/.test(e.key)) swallow(e);
+    }, true);
+    css.push(
+      'html[data-unscroll-page="reel-one"], html[data-unscroll-page="reel-one"] body {' +
+      ' overflow: hidden !important; overscroll-behavior: none !important; }',
+      'html[data-unscroll-page="reel-one"] main * { scroll-snap-type: none !important; overscroll-behavior: none !important; }'
+    );
+    CSS = css.join('\n');
+  }
+  var backTimer = null;
 
   function ensureStyle() {
     if (document.getElementById('unscroll-css')) return;
@@ -116,7 +159,18 @@
   function tag() {
     var root = document.documentElement;
     if (!root) return;
-    var p = page(location.pathname);
+    var path = location.pathname;
+    var p = page(path);
+    if (swipedToAnotherReel(path)) {
+      p = 'blocked'; // never show a frame of the next reel
+      if (!backTimer) backTimer = setTimeout(function () {
+        backTimer = null;
+        // The app usually steps back itself; only do it if we're still on the other reel.
+        if (swipedToAnotherReel(location.pathname)) history.back();
+      }, 400);
+    } else {
+      lastPath = path;
+    }
     if (root.getAttribute('data-unscroll-page') !== p) {
       root.setAttribute('data-unscroll-page', p);
       if (p === 'home') showQuote();
