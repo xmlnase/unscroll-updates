@@ -52,6 +52,12 @@
     'html[data-unscroll-page="search"] main a[href^="/p/"],',
     'html[data-unscroll-page="search"] main a[href^="/reel/"] { display: none !important; }',
 
+    /* A post or reel opened from a chat pops up in a box whose bottom half (likes,
+       comments) is wider than the video, so on a phone its right side is cut off.
+       Keep everything inside the box. */
+    '[role="dialog"] article, [role="dialog"] article * { max-width: 100% !important; min-width: 0 !important; box-sizing: border-box; }',
+    '[role="dialog"] article section { flex-wrap: wrap !important; }',
+
     /* A blocked page never shows a single frame while we navigate away. */
     'html[data-unscroll-page="blocked"] body { visibility: hidden !important; }'
   ];
@@ -107,24 +113,25 @@
    * "Only reels sent to me": one reel plays, but you can't swipe on to the next.
    * Instagram opens a reel from a DM in different ways (its own /reel/ page, a pop-up
    * over the chat, an in-place viewer), so the lock doesn't rely on the address:
-   *  1. A swipe that starts on a big video (taller than 65% of the screen, i.e. a
-   *     reel, not a 4:5 post video) is swallowed: no scrolling, no swiping. Taps
-   *     still work (pause, like, sound). Stories keep their own swipes.
+   *  1. A swipe that starts on a reel-shaped video (portrait, at least 3:2, not a
+   *     4:5 post video) is swallowed: no scrolling, no swiping. Taps still work
+   *     (pause, like, sound). Stories keep their own swipes.
    *  2. A scroll box holding that video is pinned where it was, in case a swipe
    *     gets through some other way.
-   *  3. If the address moves from one reel to a different one, the page is hidden
-   *     and we step back to the reel you were sent.
+   *  3. If the address moves straight from one post or reel to a different one
+   *     (/p/ID, /reel/ID, /name/reel/ID, /reels/ID: a chat opens a reel as /p/ID),
+   *     the page is hidden and we step back to the one you were sent.
    */
   var lastPath = null;
-  /* Same reel? Compare IDs, so /reel/ID and /name/reel/ID count as one. */
-  function reelKey(p) {
-    var m = /\/reel\/([^\/?#]+)/i.exec(p);
-    return m ? m[1].toLowerCase() : String(p).toLowerCase().replace(/\/+$/, '');
+  /* The post/reel ID in an address, or null. /p/X, /reel/X and /name/reel/X are one item. */
+  function mediaKey(p) {
+    var m = /\/(?:p|reel|reels|tv)\/([^\/?#]+)/i.exec(p || '');
+    return m ? m[1].toLowerCase() : null;
   }
-  function samePath(a, b) { return reelKey(a) === reelKey(b); }
   function swipedToAnotherReel(p) {
-    return REELS === 'SHARED' && lastPath !== null &&
-      kind(p) === 'SINGLE_REEL' && kind(lastPath) === 'SINGLE_REEL' && !samePath(p, lastPath);
+    if (REELS === 'FULL' || lastPath === null) return false;
+    var a = mediaKey(lastPath), b = mediaKey(p);
+    return !!a && !!b && a !== b;
   }
 
   var gesture = null; /* { x, y, locked, boxes: [[el, top, left]] } while a finger is down */
@@ -136,7 +143,7 @@
     var vids = document.getElementsByTagName('video');
     for (var i = 0; i < vids.length; i++) {
       var r = vids[i].getBoundingClientRect();
-      if (r.height >= vh * 0.65 && x >= r.left && x <= r.right && y >= r.top && y <= r.bottom) return vids[i];
+      if (r.height >= vh * 0.3 && r.height >= r.width * 1.5 && x >= r.left && x <= r.right && y >= r.top && y <= r.bottom) return vids[i];
     }
     return null;
   }
