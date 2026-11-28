@@ -1,0 +1,23 @@
+{
+  "configVersion": 1,
+  "script": "unscroll.js",
+
+  "reelsUnlockMinutes": 10,
+  "reelsUnlockDelaySeconds": 10,
+
+  "rules": [
+    { "match": "^/$",                     "page": "HOME" },
+    { "match": "^/explore/search(/.*)?$", "page": "SEARCH" },
+    { "match": "^/explore(/.*)?$",        "page": "EXPLORE" },
+    { "match": "^/reels(/.*)?$",          "page": "REELS_FEED" },
+    { "match": "^/reel/.+",               "page": "SINGLE_REEL" },
+    { "match": "^/[^/]+/reels/?$",        "page": "PROFILE_REELS" }
+  ],
+
+  "latestApk": {
+    "versionCode": 2,
+    "versionName": "0.2",
+    "url": "",
+    "notes": ""
+  }
+}
