@@ -110,17 +110,10 @@
   }
 
   /*
-   * "Only reels sent to me": one reel plays, but you can't swipe on to the next.
-   * Instagram opens a reel from a DM in different ways (its own /reel/ page, a pop-up
-   * over the chat, an in-place viewer), so the lock doesn't rely on the address:
-   *  1. A swipe that starts on a reel-shaped video (portrait, at least 3:2, not a
-   *     4:5 post video) is swallowed: no scrolling, no swiping. Taps still work
-   *     (pause, like, sound). Stories keep their own swipes.
-   *  2. A scroll box holding that video is pinned where it was, in case a swipe
-   *     gets through some other way.
-   *  3. If the address moves straight from one post or reel to a different one
-   *     (/p/ID, /reel/ID, /name/reel/ID, /reels/ID: a chat opens a reel as /p/ID),
-   *     the page is hidden and we step back to the one you were sent.
+   * Reels sent to you play one at a time. Trying to go on to another one (a swipe or
+   * scroll on the reel, the reel sliding away, or the address moving to a different
+   * post or reel) puts up a full-screen "No scrolling" screen. It pauses the video and
+   * its only way out is back to Messages. (A chat opens a reel as /p/ID in a pop-up.)
    */
   var lastPath = null;
   /* The post/reel ID in an address, or null. /p/X, /reel/X and /name/reel/X are one item. */
@@ -133,74 +126,127 @@
     var a = mediaKey(lastPath), b = mediaKey(p);
     return !!a && !!b && a !== b;
   }
-
-  var gesture = null; /* { x, y, locked, boxes: [[el, top, left]] } while a finger is down */
-  function lockable() {
-    return REELS !== 'FULL' && !/^\/stories\//i.test(location.pathname);
+  /* Watching one post or reel (not stories, chats or feeds)? Only then does the lock apply. */
+  function onOneItem() {
+    return REELS !== 'FULL' && !!mediaKey(location.pathname) && !/^\/stories\//i.test(location.pathname);
   }
-  function bigVideoAt(x, y) {
-    var vh = window.innerHeight || 800;
+  /* A reel-shaped video: portrait 3:2 or taller (not a 4:5 post video) and reasonably big. */
+  function isReel(v) {
+    var r = v.getBoundingClientRect();
+    return r.height >= (window.innerHeight || 800) * 0.3 && r.height >= r.width * 1.5;
+  }
+  function reelAt(x, y) {
     var vids = document.getElementsByTagName('video');
     for (var i = 0; i < vids.length; i++) {
       var r = vids[i].getBoundingClientRect();
-      if (r.height >= vh * 0.3 && r.height >= r.width * 1.5 && x >= r.left && x <= r.right && y >= r.top && y <= r.bottom) return vids[i];
+      if (isReel(vids[i]) && x >= r.left && x <= r.right && y >= r.top && y <= r.bottom) return vids[i];
     }
     return null;
   }
-  function scrollBoxes(el) {
-    var out = [];
-    for (var n = el && el.parentElement; n; n = n.parentElement) {
-      if (n.scrollHeight > n.clientHeight + 20 || n.scrollWidth > n.clientWidth + 20) out.push([n, n.scrollTop, n.scrollLeft]);
-    }
-    return out;
+
+  var blocked = false;
+  function pauseAll() {
+    var vids = document.getElementsByTagName('video');
+    for (var i = 0; i < vids.length; i++) { try { vids[i].muted = true; vids[i].pause(); } catch (e) {} }
   }
-  function point(e) {
-    var t = (e.touches && e.touches[0]) || e;
-    return { x: t.clientX, y: t.clientY };
+  function block() {
+    if (blocked || REELS === 'FULL') return;
+    blocked = true;
+    pauseAll();
+    var q = QUOTES.length ? QUOTES[Math.floor(Math.random() * QUOTES.length)] : null;
+    var el = document.createElement('div');
+    el.id = 'unscroll-stop';
+    el.setAttribute('style', [
+      'position:fixed', 'inset:0', 'z-index:2147483647', 'background:#0b0b0f',
+      'display:flex', 'flex-direction:column', 'align-items:center', 'justify-content:center',
+      'padding:32px', 'box-sizing:border-box', 'text-align:center', 'color:#ececf1',
+      'font:16px/1.45 -apple-system,Roboto,sans-serif', 'touch-action:none'
+    ].join(';'));
+    el.innerHTML =
+      '<div style="font-size:56px;line-height:1">✋</div>' +
+      '<div style="font-size:24px;font-weight:700;margin:16px 0 8px">No scrolling</div>' +
+      '<div style="color:#a8a8b0;max-width:320px">You watched the reel you were sent. Swiping on to more reels is blocked.</div>' +
+      '<div id="unscroll-stop-q" style="font:italic 16px/1.5 Georgia,serif;color:#8e8e96;max-width:320px;margin-top:28px;white-space:pre-line"></div>' +
+      '<button id="unscroll-stop-btn" style="margin-top:36px;padding:14px 28px;border:0;border-radius:12px;' +
+      'background:#ff8a65;color:#0b0b0f;font:600 16px -apple-system,Roboto,sans-serif">Back to Messages</button>';
+    if (q) el.querySelector('#unscroll-stop-q').textContent = q.by ? '“' + q.text + '”\n— ' + q.by : q.text;
+    ['touchstart', 'touchmove', 'wheel', 'pointerdown', 'pointermove', 'click'].forEach(function (t) {
+      el.addEventListener(t, function (e) {
+        if (e.target && e.target.id === 'unscroll-stop-btn') return;
+        if (e.cancelable) e.preventDefault();
+        e.stopPropagation();
+      }, { passive: false });
+    });
+    el.querySelector('#unscroll-stop-btn').addEventListener('click', function () {
+      location.href = '/direct/inbox/';
+    });
+    (document.body || document.documentElement).appendChild(el);
   }
+  function unblockIfLeft() {
+    /* Leaving the post/reel (back to the chat, another tab) takes the screen away. */
+    if (!blocked || mediaKey(location.pathname)) return;
+    blocked = false;
+    watch = null;
+    var el = document.getElementById('unscroll-stop');
+    if (el) el.remove();
+  }
+
+  /* A swipe or scroll that starts on the reel. */
+  var start = null;
+  function point(e) { var t = (e.touches && e.touches[0]) || e; return { x: t.clientX, y: t.clientY }; }
   function onStart(e) {
-    gesture = null;
-    if (!lockable()) return;
+    start = null;
+    if (!onOneItem() || blocked) return;
     var p = point(e);
-    var v = bigVideoAt(p.x, p.y);
-    if (v) gesture = { x: p.x, y: p.y, boxes: scrollBoxes(v) };
+    if (reelAt(p.x, p.y)) start = p;
   }
   function onMove(e) {
-    if (!gesture) return;
-    if (e.cancelable) e.preventDefault();
-    e.stopImmediatePropagation(); /* Instagram's own swipe code never hears it */
-  }
-  function onEnd() {
-    var g = gesture;
-    if (!g) return;
-    setTimeout(function () { gesture = null; }, 600); /* let momentum settle, then let go */
-    pin(g);
-  }
-  function pin(g) {
-    for (var i = 0; i < g.boxes.length; i++) {
-      var b = g.boxes[i];
-      if (b[0].scrollTop !== b[1]) b[0].scrollTop = b[1];
-      if (b[0].scrollLeft !== b[2]) b[0].scrollLeft = b[2];
+    if (!start) return;
+    var p = point(e);
+    if (Math.abs(p.y - start.y) > 24 || Math.abs(p.x - start.x) > 40) {
+      if (e.cancelable) e.preventDefault();
+      e.stopImmediatePropagation();
+      start = null;
+      block();
     }
   }
+
+  /* The reel sliding away without a swipe we saw (or after one). */
+  var watch = null; /* { key, video, top } for the reel on screen */
+  function checkReelMoved() {
+    if (blocked || !onOneItem()) { if (!onOneItem()) watch = null; return; }
+    var key = mediaKey(location.pathname);
+    if (!watch || watch.key !== key) {
+      var vids = document.getElementsByTagName('video');
+      for (var i = 0; i < vids.length; i++) {
+        if (isReel(vids[i])) { watch = { key: key, video: vids[i], top: vids[i].getBoundingClientRect().top }; return; }
+      }
+      return;
+    }
+    var v = watch.video;
+    if (!v.isConnected) { watch = null; return; }
+    var r = v.getBoundingClientRect();
+    if (Math.abs(r.top - watch.top) > r.height / 3) block();
+  }
+
   if (REELS !== 'FULL') {
     var opt = { capture: true, passive: false };
     window.addEventListener('touchstart', onStart, opt);
-    window.addEventListener('pointerdown', function (e) { if (!gesture) onStart(e); }, opt);
-    ['touchmove', 'pointermove', 'wheel'].forEach(function (type) {
-      window.addEventListener(type, function (e) {
-        if (type === 'wheel' && lockable() && bigVideoAt(e.clientX, e.clientY)) {
-          e.preventDefault(); e.stopImmediatePropagation(); return;
-        }
-        onMove(e);
-      }, opt);
+    window.addEventListener('pointerdown', function (e) { if (!start) onStart(e); }, opt);
+    window.addEventListener('touchmove', onMove, opt);
+    window.addEventListener('pointermove', onMove, opt);
+    window.addEventListener('wheel', function (e) {
+      if (onOneItem() && reelAt(e.clientX, e.clientY)) {
+        if (e.cancelable) e.preventDefault();
+        e.stopImmediatePropagation();
+        block();
+      }
+    }, opt);
+    ['touchend', 'touchcancel', 'pointerup', 'pointercancel'].forEach(function (t) {
+      window.addEventListener(t, function () { start = null; }, true);
     });
-    ['touchend', 'touchcancel', 'pointerup', 'pointercancel'].forEach(function (type) {
-      window.addEventListener(type, onEnd, true);
-    });
-    window.addEventListener('scroll', function () { if (gesture) pin(gesture); }, true);
+    window.addEventListener('scroll', checkReelMoved, true);
   }
-  var backTimer = null;
 
   function ensureStyle() {
     if (document.getElementById('unscroll-css')) return;
@@ -218,15 +264,13 @@
     var path = location.pathname;
     var p = page(path);
     if (swipedToAnotherReel(path)) {
-      p = 'blocked'; // never show a frame of the next reel
-      if (!backTimer) backTimer = setTimeout(function () {
-        backTimer = null;
-        // The app usually steps back itself; only do it if we're still on the other reel.
-        if (swipedToAnotherReel(location.pathname)) history.back();
-      }, 400);
-    } else {
+      block(); // a different post/reel straight after the one you were sent
+    } else if (!blocked) {
       lastPath = path;
     }
+    unblockIfLeft();
+    if (blocked) pauseAll(); // nothing plays behind the screen
+    else checkReelMoved();
     if (root.getAttribute('data-unscroll-page') !== p) {
       root.setAttribute('data-unscroll-page', p);
       if (p === 'home') showQuote();
