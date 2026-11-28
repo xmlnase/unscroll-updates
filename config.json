@@ -1,5 +1,5 @@
 {
-  "configVersion": 1,
+  "configVersion": 2,
   "script": "unscroll.js",
 
   "reelsUnlockMinutes": 10,
@@ -17,7 +17,7 @@
   "latestApk": {
     "versionCode": 2,
     "versionName": "0.2",
-    "url": "",
+    "url": "https://github.com/xmlnase/unscroll-updates/releases/latest/download/Unscroll.apk",
     "notes": ""
   }
 }
