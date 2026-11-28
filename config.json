@@ -1,5 +1,5 @@
 {
-  "configVersion": 3,
+  "configVersion": 4,
   "script": "unscroll.js",
   "reelsUnlockMinutes": 10,
   "reelsUnlockDelaySeconds": 10,
@@ -146,9 +146,9 @@
     }
   ],
   "latestApk": {
-    "versionCode": 3,
-    "versionName": "0.3",
+    "versionCode": 4,
+    "versionName": "0.4",
     "url": "https://github.com/xmlnase/unscroll-updates/releases/latest/download/Unscroll.apk",
-    "notes": "Quotes and gentle reminders, today's stats and your Reels-free streak, a daily limit on Reels breaks, and Reload page in the ⋯ menu."
+    "notes": "Fixes: swiping from one shared reel to the next is now blocked; the No connection strip clears once you're back online; Later on an update waits a day; cut-off update downloads are caught. The profile Reels tab is hidden while Reels are blocked."
   }
 }

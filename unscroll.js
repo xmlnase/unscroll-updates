@@ -54,6 +54,8 @@
   ];
   /* Reels links stay hidden unless Reels are unlocked. */
   if (REELS !== 'FULL') css.unshift('a[href="/reels/"], a[href^="/reels/"] { display: none !important; }');
+  /* A profile's Reels tab (/name/reels/) only leads to "blocked" while Reels are off. */
+  if (REELS === 'OFF') css.unshift('a[href$="/reels/"] { display: none !important; }');
   var CSS = css.join('\n');
 
   /* Home: a quote where the feed used to be, a new one each time you come back. */
